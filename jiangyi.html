@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>讲义 · 高中数学</title>
+<title>Math is Fun · 讲义</title>
 <style>
 * { box-sizing: border-box; }
 body { margin: 0; background: #F3EEE6; color: #2B2724; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; line-height: 1.8; }
@@ -16,12 +16,17 @@ main { max-width: 900px; margin: 0 auto; padding: 36px 16px 60px; display: grid;
 .back-home { position:fixed; left:14px; top:14px; z-index:20; background:#9C6634; color:#fff; text-decoration:none; padding:7px 14px; border-radius:20px; font-size:14px; box-shadow:0 2px 8px rgba(0,0,0,.18); }
 .back-home:hover { background:#7a4f27; }
 @media (max-width: 700px) { main { grid-template-columns: 1fr; } }
+
+.brand { display:flex; align-items:center; justify-content:center; gap:16px; flex-wrap:wrap; }
+.logo { width:58px; height:58px; border-radius:16px; background:linear-gradient(135deg,#A9713F,#9C6634 60%,#7a4f27); color:#FBF6EE; font-family:Georgia,"Times New Roman",serif; font-style:italic; font-size:32px; display:flex; align-items:center; justify-content:center; box-shadow:0 6px 16px rgba(156,102,52,.35); transform:rotate(-6deg); }
+.wordmark { font-family:Georgia,"Times New Roman",serif; font-style:italic; font-weight:bold; font-size:40px; letter-spacing:1px; line-height:1.1; background:linear-gradient(90deg,#9C6634,#C98A4B 55%,#9C6634); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.wordmark small { display:block; font-family:"Microsoft YaHei","PingFang SC",sans-serif; font-style:normal; font-weight:normal; font-size:14px; letter-spacing:6px; color:#8C857D; margin-top:6px; -webkit-text-fill-color:#8C857D; }
+header .sub { margin-top:12px; }
 </style></head>
 <body>
 <a class="back-home" href="index.html">← 返回入口页</a>
 <header>
-  <h1>讲义</h1>
-  <p>每类题型按“方法讲解 → 解题流程 → 同类对比 → 真题精讲”展开，例题全部为已核对出处的高考真题，配有可交互动画。</p>
+  <div class="brand"><div class="logo">π</div><div class="wordmark">Math is Fun<small>讲义</small></div></div><p class="sub">每类题型按“方法讲解 → 解题流程 → 同类对比 → 真题精讲”展开，例题全部为已核对出处的高考真题，配有可交互动画。</p>
 </header>
 <main>
   <a class="card" href="daoshu.html">

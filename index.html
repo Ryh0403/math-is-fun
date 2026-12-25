@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>高中数学 · 讲义与故事汇</title>
+<title>Math is Fun · 高中数学讲义与故事汇</title>
 <style>
 * { box-sizing: border-box; }
 body { margin: 0; background: #F3EEE6; color: #2B2724; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; line-height: 1.8; }
@@ -15,11 +15,16 @@ main { max-width: 900px; margin: 0 auto; padding: 36px 16px 60px; display: grid;
 .card .go { display: inline-block; margin-top: 14px; color: #fff; background: #9C6634; border-radius: 4px; padding: 7px 18px; font-size: 15px; }
 footer { text-align: center; color: #B3ADA5; font-size: 13px; padding: 0 0 40px; }
 @media (max-width: 700px) { main { grid-template-columns: 1fr; } }
+
+.brand { display:flex; align-items:center; justify-content:center; gap:16px; flex-wrap:wrap; }
+.logo { width:58px; height:58px; border-radius:16px; background:linear-gradient(135deg,#A9713F,#9C6634 60%,#7a4f27); color:#FBF6EE; font-family:Georgia,"Times New Roman",serif; font-style:italic; font-size:32px; display:flex; align-items:center; justify-content:center; box-shadow:0 6px 16px rgba(156,102,52,.35); transform:rotate(-6deg); }
+.wordmark { font-family:Georgia,"Times New Roman",serif; font-style:italic; font-weight:bold; font-size:40px; letter-spacing:1px; line-height:1.1; background:linear-gradient(90deg,#9C6634,#C98A4B 55%,#9C6634); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.wordmark small { display:block; font-family:"Microsoft YaHei","PingFang SC",sans-serif; font-style:normal; font-weight:normal; font-size:14px; letter-spacing:6px; color:#8C857D; margin-top:6px; -webkit-text-fill-color:#8C857D; }
+header .sub { margin-top:12px; }
 </style></head>
 <body>
 <header>
-  <h1>高中数学 · 讲义与故事汇</h1>
-  <p>讲义：按题型归纳方法，配已核对出处的高考真题与交互动画；故事汇：知识点的由来、数学家逸事与数学奇闻。</p>
+  <div class="brand"><div class="logo">π</div><div class="wordmark">Math is Fun<small>高中数学 · 讲义与故事汇</small></div></div><p class="sub">讲义：按题型归纳方法，配已核对出处的高考真题与交互动画；故事汇：知识点的由来、数学家逸事与数学奇闻。</p>
 </header>
 <main>
   <a class="card" href="jiangyi.html">
