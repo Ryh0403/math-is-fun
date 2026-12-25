@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>割圆术：从刘徽到祖冲之 - 高中数学故事汇</title>
+<link rel="stylesheet" href="../style.css">
+<style>.back-home { position:fixed; left:14px; top:14px; z-index:20; background:#9C6634; color:#fff; text-decoration:none; padding:7px 14px; border-radius:20px; font-size:14px; box-shadow:0 2px 8px rgba(0,0,0,.18); } .back-home:hover { background:#7a4f27; }</style></head>
+<body><a class="back-home" href="../../index.html">← 返回入口页</a>
+
+<header class="site">
+  <h1><a href="../index.html">高中数学故事汇</a></h1>
+  <p class="sub">知识点的由来、数学家的逸事、与数学有关的奇闻异事，每篇几分钟，读完顺便理解课本。</p>
+</header>
+
+<main class="story">
+  <nav class="back"><a href="../index.html">← 全部故事</a></nav>
+  <article>
+    <span class="chip origin">知识的由来</span>
+    <h1>割圆术：从刘徽到祖冲之</h1>
+    <p class="meta">相关知识点：圆周率 · 极限 · 数列 ｜ 阅读约 2 分钟</p>
+<h2>周三径一够用吗</h2>
+<p>很久以前，人们用“周三径一”来计算圆的周长，也就是取圆周率为 3。这个结果用于日常测量大体够用，但对精确计算来说误差太大。</p>
+<p>公元 263 年，三国时期的数学家刘徽为《九章算术》作注。他提出了一种系统的方法，叫作<strong>割圆术</strong>。</p>
+
+<h2>割之弥细，所失弥少</h2>
+<p>刘徽的做法是：从圆内接正六边形开始，不断把边数加倍，得到正十二边形、正二十四边形……这些多边形的周长越来越接近圆的周长。</p>
+<blockquote>割之弥细，所失弥少，割之又割，以至于不可割，则与圆周合体而无所失矣。<cite>刘徽《九章算术注》</cite></blockquote>
+<p>意思是：分割得越细，损失的部分就越少；不断分割下去，多边形就几乎与圆重合了。这正是极限思想的朴素表达。刘徽算到正 192 边形，得到圆周率约为 3.14；后来又算到正 3072 边形，得到约 3.1416。</p>
+<p>拖动下面的滑块，看看边数加倍时，多边形的周长怎样逼近圆的周长。</p>
+
+<figure>
+<svg id="geyuan-svg" viewBox="0 0 340 340" width="340" height="340" role="img" aria-label="圆内接正多边形"></svg>
+<figcaption>圆内接正多边形（蓝色）与圆的周长比较</figcaption>
+<div class="demo">
+  <label for="geyuan-range">边数加倍</label>
+  <input id="geyuan-range" type="range" min="0" max="7" step="1" value="0">
+  <output id="geyuan-out" for="geyuan-range"></output>
+</div>
+</figure>
+
+<h2>祖冲之的世界纪录</h2>
+<p>约两百年后，南北朝的祖冲之（429—500）把圆周率推进到了小数点后第七位。《隋书·律历志》记载，他得出的圆周率在 3.1415926 和 3.1415927 之间，并给出了两个分数近似值：约率 22/7 和密率 355/113。</p>
+<p>其中密率 355/113 是一个极好的近似值，与圆周率的真值相差不到百万分之一，而分母却非常简洁。这个值在约一千年后才在欧洲重新得到。祖冲之的计算方法记载在他的著作《缀术》里，可惜这部书已经失传，他具体怎样算出这个结果，至今仍是一个未解之谜。</p>
+<aside class="think">
+<b>想一想</b>
+<p>正多边形的边数越多，周长越接近圆周长，但它永远比圆的周长略短。内接多边形的周长和圆周长之间，隔着的正是“极限”这两个字。</p>
+</aside>
+<script>
+(function () {
+  var svg = document.getElementById('geyuan-svg');
+  var range = document.getElementById('geyuan-range');
+  var out = document.getElementById('geyuan-out');
+  var cx = 170, cy = 170, r = 150;
+  function draw(n) {
+    var pts = [];
+    for (var k = 0; k < n; k++) {
+      var a = -Math.PI / 2 + 2 * Math.PI * k / n;
+      pts.push((cx + r * Math.cos(a)).toFixed(2) + ',' + (cy + r * Math.sin(a)).toFixed(2));
+    }
+    svg.innerHTML =
+      '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="none" stroke="#A9713F" stroke-width="2"/>' +
+      '<polygon points="' + pts.join(' ') + '" fill="rgba(76,97,122,.18)" stroke="#4C617A" stroke-width="2"/>' +
+      '<circle cx="' + cx + '" cy="' + cy + '" r="3" fill="#9C6634"/>';
+    var ratio = n * Math.sin(Math.PI / n);
+    out.textContent = '正 ' + n + ' 边形，周长 ÷ 直径 ≈ ' + ratio.toFixed(5);
+  }
+  range.addEventListener('input', function () { draw(6 * Math.pow(2, Number(range.value))); });
+  draw(6);
+})();
+</script>
+  </article>
+  <nav class="pager">
+    <a class="prev" href="wulishu.html"><small>上一篇</small><span class="t">无理数的发现与“万物皆数”</span></a>
+    <a class="next" href="zenuo.html"><small>下一篇</small><span class="t">芝诺悖论：阿基里斯为什么追不上乌龟</span></a>
+  </nav>
+</main>
+
+<footer>故事中的人物、年代与出处尽量依据可查的史料，属于传说的地方文中已注明。<br>仅供教学使用。</footer>
+
+
+</body>
+</html>

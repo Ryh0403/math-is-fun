@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>芝诺悖论：阿基里斯为什么追不上乌龟 - 高中数学故事汇</title>
+<link rel="stylesheet" href="../style.css">
+<style>.back-home { position:fixed; left:14px; top:14px; z-index:20; background:#9C6634; color:#fff; text-decoration:none; padding:7px 14px; border-radius:20px; font-size:14px; box-shadow:0 2px 8px rgba(0,0,0,.18); } .back-home:hover { background:#7a4f27; }</style></head>
+<body><a class="back-home" href="../../index.html">← 返回入口页</a>
+
+<header class="site">
+  <h1><a href="../index.html">高中数学故事汇</a></h1>
+  <p class="sub">知识点的由来、数学家的逸事、与数学有关的奇闻异事，每篇几分钟，读完顺便理解课本。</p>
+</header>
+
+<main class="story">
+  <nav class="back"><a href="../index.html">← 全部故事</a></nav>
+  <article>
+    <span class="chip odd">奇闻异事</span>
+    <h1>芝诺悖论：阿基里斯为什么追不上乌龟</h1>
+    <p class="meta">相关知识点：等比数列 · 数列极限 · 无限 ｜ 阅读约 2 分钟</p>
+<h2>希腊英雄和一只乌龟</h2>
+<p>公元前 5 世纪，古希腊哲学家芝诺（Zeno of Elea）提出了一个著名的论证：希腊神话中跑得最快的英雄阿基里斯，永远追不上起跑在先的一只乌龟。</p>
+<p>他的理由是：阿基里斯要追上乌龟，必须先到达乌龟出发的地方。等他赶到，乌龟已经向前爬了一段路；等他再追到那里，乌龟又向前爬了一小段。如此下去，乌龟总在阿基里斯前面一点点，所以阿基里斯永远追不上乌龟。</p>
+
+<h2>“永远追不上”错在哪里</h2>
+<p>芝诺把这个过程分成了无穷多个阶段，然后断言：无穷多个阶段加起来，需要无穷长的时间。<strong>问题恰恰出在这里：无穷多个数相加，结果不一定是无穷大。</strong></p>
+<p>设阿基里斯的速度是每秒 10 米，乌龟每秒 1 米，乌龟在前面 100 米处。阿基里斯跑完这 100 米需要 10 秒，这时乌龟前进了 10 米；再追上这 10 米需要 1 秒，乌龟又前进了 1 米……每一步需要的时间依次是</p>
+<p style="text-align:center">10，1，0.1，0.01，…</p>
+<p>这是一个等比数列，公比为 0.1，小于 1。它的所有项之和是 10 ÷ (1 − 0.1) ≈ 11.11 秒。也就是说，这无穷多个阶段加起来，只用了大约 11 秒，之后阿基里斯就把乌龟甩在了身后。</p>
+
+<h2>悖论的价值</h2>
+<p>芝诺提出这些论证，本意是为他的老师巴门尼德辩护，论证“运动只是表象”。他的论证困扰了数学家和哲学家两千多年，直到 19 世纪实数理论和极限理论严格建立起来，人们才能用严密的语言把话说清楚。</p>
+<p>所以有人说，芝诺的悖论并没有难倒数学，反而逼着数学把“无限”想得更明白。课本上数列极限的 ε-N 定义，就是这个漫长思考的终点。</p>
+<aside class="box">
+<b>接上课本</b>
+<p>无穷递缩等比数列的所有项之和是 S = a<sub>1</sub> / (1 − q)，其中 |q| &lt; 1。芝诺悖论里，a<sub>1</sub> = 10，q = 0.1。</p>
+</aside>
+  </article>
+  <nav class="pager">
+    <a class="prev" href="geyuan.html"><small>上一篇</small><span class="t">割圆术：从刘徽到祖冲之</span></a>
+    <a class="next" href="feima.html"><small>下一篇</small><span class="t">费马大定理：页边上的三百年难题</span></a>
+  </nav>
+</main>
+
+<footer>故事中的人物、年代与出处尽量依据可查的史料，属于传说的地方文中已注明。<br>仅供教学使用。</footer>
+
+
+</body>
+</html>

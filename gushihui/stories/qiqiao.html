@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>七桥问题：一次散步开创了一门学科 - 高中数学故事汇</title>
+<link rel="stylesheet" href="../style.css">
+<style>.back-home { position:fixed; left:14px; top:14px; z-index:20; background:#9C6634; color:#fff; text-decoration:none; padding:7px 14px; border-radius:20px; font-size:14px; box-shadow:0 2px 8px rgba(0,0,0,.18); } .back-home:hover { background:#7a4f27; }</style></head>
+<body><a class="back-home" href="../../index.html">← 返回入口页</a>
+
+<header class="site">
+  <h1><a href="../index.html">高中数学故事汇</a></h1>
+  <p class="sub">知识点的由来、数学家的逸事、与数学有关的奇闻异事，每篇几分钟，读完顺便理解课本。</p>
+</header>
+
+<main class="story">
+  <nav class="back"><a href="../index.html">← 全部故事</a></nav>
+  <article>
+    <span class="chip odd">奇闻异事</span>
+    <h1>七桥问题：一次散步开创了一门学科</h1>
+    <p class="meta">相关知识点：图论 · 一笔画 · 逻辑推理 ｜ 阅读约 2 分钟</p>
+<h2>城市里的小谜题</h2>
+<p>18 世纪，东普鲁士的柯尼斯堡（今俄罗斯加里宁格勒）横跨普雷格尔河。河中有两座小岛，岛与两岸之间一共架着七座桥。城里的人散步时喜欢玩一个游戏：<strong>能不能不重复地一次走遍七座桥，再回到出发点？</strong>试过的人很多，没有人成功。</p>
+
+<h2>欧拉的洞察</h2>
+<p>1736 年，在圣彼得堡科学院工作的欧拉（Leonhard Euler）听说了这个问题。他敏锐地意识到，桥的长度、岛的形状、路途远近都无关紧要，重要的只有一件事：<strong>哪两块陆地之间有几座桥相连</strong>。</p>
+<p>于是他把四块陆地（北岸、南岸和两座岛）各看作一个点，把七座桥看作连接点与点的线。问题就变成了：能不能用一笔把这张图上的所有线都画出来？</p>
+
+<h2>奇点决定一切</h2>
+<p>欧拉的论证非常简洁。笔从某个点经过时，一定是从一条线进来，再从另一条线出去，所以中间经过的点，连着的线一定是偶数条。</p>
+<p>只有起点和终点例外，它们可以各自多出一条线。因此，一笔画最多只能有两个点连着奇数条线（奇点）。而柯尼斯堡的七座桥连出去的线数分别是 5、3、3、3，<strong>四个点全是奇点</strong>，所以一次走遍是不可能的。</p>
+<p>由此欧拉得到了一笔画的判定规则：奇点个数为 0 或 2 时可以一笔画成，否则不能。</p>
+
+<h2>一个新学科的诞生</h2>
+<p>欧拉把这类问题称为“位置几何”，只研究位置关系而不涉及长短。他的这篇论文被公认为图论的第一篇论文，也被看作拓扑学的起点。今天，地图导航寻找最短路线、社交网络分析好友关系、互联网上的信息传递，用的都是同一套“点与线”的语言。</p>
+<aside class="think">
+<b>想一想</b>
+<p>把七座桥减少到六座，能不能做到？如果再增加一座桥呢？用奇点的个数来判断。</p>
+</aside>
+  </article>
+  <nav class="pager">
+    <a class="prev" href="fen-duzhu.html"><small>上一篇</small><span class="t">分赌注问题：概率论诞生于赌桌</span></a>
+    <a class="next" href="wulishu.html"><small>下一篇</small><span class="t">无理数的发现与“万物皆数”</span></a>
+  </nav>
+</main>
+
+<footer>故事中的人物、年代与出处尽量依据可查的史料，属于传说的地方文中已注明。<br>仅供教学使用。</footer>
+
+
+</body>
+</html>

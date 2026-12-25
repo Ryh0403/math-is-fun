@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>高中数学故事汇</title>
+<link rel="stylesheet" href="style.css">
+<style>.back-home { position:fixed; left:14px; top:14px; z-index:20; background:#9C6634; color:#fff; text-decoration:none; padding:7px 14px; border-radius:20px; font-size:14px; box-shadow:0 2px 8px rgba(0,0,0,.18); } .back-home:hover { background:#7a4f27; }</style></head>
+<body><a class="back-home" href="../index.html">← 返回入口页</a>
+
+<header class="site">
+  <h1><a href="index.html">高中数学故事汇</a></h1>
+  <p class="sub">知识点的由来、数学家的逸事、与数学有关的奇闻异事，每篇几分钟，读完顺便理解课本。</p>
+</header>
+
+<main class="home">
+  <div class="filters" id="filters">
+    <button class="on" data-cat="all">全部 20</button>
+    <button data-cat="origin">知识的由来 10</button>
+    <button data-cat="people">数学家逸事 4</button>
+    <button data-cat="odd">奇闻异事 6</button>
+  </div>
+  <div class="grid" id="grid">
+  <a class="card" href="stories/zuobiao.html" data-cat="origin" data-i="0">
+    <span class="chip origin">知识的由来</span>
+    <h2>直角坐标系：一只苍蝇引发的传说</h2>
+    <p>数与形是怎么走到一起的？答案藏在 1637 年的一本附录里。</p>
+    <p class="tags">相关知识点：解析几何 · 函数图像 · 直线与圆锥曲线</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/yuanzhui.html" data-cat="origin" data-i="1">
+    <span class="chip origin">知识的由来</span>
+    <h2>圆锥曲线的名字是怎么来的</h2>
+    <p>椭圆、抛物线、双曲线，这三个名字原本说的是“缺一点”“正好”“多出来”。</p>
+    <p class="tags">相关知识点：椭圆 · 双曲线 · 抛物线</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/xushu.html" data-cat="origin" data-i="2">
+    <span class="chip origin">知识的由来</span>
+    <h2>虚数：一个“不存在”的数</h2>
+    <p>它刚出现时被当作“诡辩的量”，过了两百多年才被承认是一个数。</p>
+    <p class="tags">相关知识点：复数 · 实数 · 方程的根</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/duishu.html" data-cat="origin" data-i="3">
+    <span class="chip origin">知识的由来</span>
+    <h2>对数：让天文学家延寿的发明</h2>
+    <p>它把乘除变成加减，把几天的苦差事变成查表。</p>
+    <p class="tags">相关知识点：对数 · 指数 · 等比数列</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/yanghui.html" data-cat="origin" data-i="4">
+    <span class="chip origin">知识的由来</span>
+    <h2>杨辉三角：比帕斯卡早了六百年</h2>
+    <p>一张数字金字塔，中国、伊朗和欧洲都把它写进了书里。</p>
+    <p class="tags">相关知识点：二项式定理 · 组合数 · 数列</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/e.html" data-cat="origin" data-i="5">
+    <span class="chip origin">知识的由来</span>
+    <h2>e 是怎么冒出来的</h2>
+    <p>它来自一个问题：利息越算越频繁，钱会不会无限多？</p>
+    <p class="tags">相关知识点：指数函数 · 数列极限 · 对数</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/zhengxian.html" data-cat="odd" data-i="6">
+    <span class="chip odd">奇闻异事</span>
+    <h2>正弦为什么叫“正弦”</h2>
+    <p>这个名字走过一场跨越千年的翻译旅行，中间还夹着一次美丽的误会。</p>
+    <p class="tags">相关知识点：三角函数 · 单位圆</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/daoshu.html" data-cat="origin" data-i="7">
+    <span class="chip origin">知识的由来</span>
+    <h2>导数是谁发明的：牛顿与莱布尼茨</h2>
+    <p>两个人的发现几乎同时，符号却各用各的，还为此争了一百多年。</p>
+    <p class="tags">相关知识点：导数 · 微积分 · 函数</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/gaosi-qiuhe.html" data-cat="people" data-i="8">
+    <span class="chip people">数学家逸事</span>
+    <h2>高斯与 1 加到 100</h2>
+    <p>一个十岁孩子的妙解，是数学史上被引用最多的童年故事。</p>
+    <p class="tags">相关知识点：等差数列 · 数列求和</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/zhengshiqi.html" data-cat="people" data-i="9">
+    <span class="chip people">数学家逸事</span>
+    <h2>高斯与正十七边形</h2>
+    <p>一个清晨的发现，让世界少了一位语言学家，多了一位“数学王子”。</p>
+    <p class="tags">相关知识点：素数 · 正多边形 · 尺规作图</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/fen-duzhu.html" data-cat="people" data-i="10">
+    <span class="chip people">数学家逸事</span>
+    <h2>分赌注问题：概率论诞生于赌桌</h2>
+    <p>一位赌徒的难题，让两位数学家通了三个月的信。</p>
+    <p class="tags">相关知识点：概率 · 数学期望 · 组合</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/qiqiao.html" data-cat="odd" data-i="11">
+    <span class="chip odd">奇闻异事</span>
+    <h2>七桥问题：一次散步开创了一门学科</h2>
+    <p>能不能一次走遍七座桥？欧拉说不能，而且告诉了你是为什么。</p>
+    <p class="tags">相关知识点：图论 · 一笔画 · 逻辑推理</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/wulishu.html" data-cat="odd" data-i="12">
+    <span class="chip odd">奇闻异事</span>
+    <h2>无理数的发现与“万物皆数”</h2>
+    <p>一个简单的正方形，动摇了一个学派的信仰。</p>
+    <p class="tags">相关知识点：实数 · 根式 · 反证法</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/geyuan.html" data-cat="origin" data-i="13">
+    <span class="chip origin">知识的由来</span>
+    <h2>割圆术：从刘徽到祖冲之</h2>
+    <p>“割之弥细，所失弥少”，一千七百年前，一位中国数学家说出了极限的思想。</p>
+    <p class="tags">相关知识点：圆周率 · 极限 · 数列</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/zenuo.html" data-cat="odd" data-i="14">
+    <span class="chip odd">奇闻异事</span>
+    <h2>芝诺悖论：阿基里斯为什么追不上乌龟</h2>
+    <p>两千多年前的一个问题，高中数学的等比数列就能回答。</p>
+    <p class="tags">相关知识点：等比数列 · 数列极限 · 无限</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/feima.html" data-cat="odd" data-i="15">
+    <span class="chip odd">奇闻异事</span>
+    <h2>费马大定理：页边上的三百年难题</h2>
+    <p>一句“这里空白太小，写不下”，让数学家忙了 358 年。</p>
+    <p class="tags">相关知识点：勾股定理 · 不等式 · 推理与证明</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/luosu.html" data-cat="origin" data-i="16">
+    <span class="chip origin">知识的由来</span>
+    <h2>罗素悖论：理发师该不该给自己刮脸</h2>
+    <p>高中数学的第一课是集合，而集合本身也曾遇到一场危机。</p>
+    <p class="tags">相关知识点：集合 · 逻辑 · 反证法</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/xiangliang.html" data-cat="origin" data-i="17">
+    <span class="chip origin">知识的由来</span>
+    <h2>向量从哪里来：哈密顿在桥上刻下的公式</h2>
+    <p>一位数学家散步时想通了一个问题，把公式刻在了桥头的石头上。</p>
+    <p class="tags">相关知识点：向量 · 复数 · 平面向量</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/huigui.html" data-cat="odd" data-i="18">
+    <span class="chip odd">奇闻异事</span>
+    <h2>“回归”的名字从哪里来</h2>
+    <p>统计里的“回归”，原本说的是身高向平均值“退回”。</p>
+    <p class="tags">相关知识点：统计 · 回归 · 正态分布</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/chenjingrun.html" data-cat="people" data-i="19">
+    <span class="chip people">数学家逸事</span>
+    <h2>陈景润与“1 + 2”</h2>
+    <p>它不是一道加法题，而是距离哥德巴赫猜想最近的一步。</p>
+    <p class="tags">相关知识点：素数 · 数论 · 推理与证明</p>
+    <span class="go">阅读故事</span>
+  </a>
+  </div>
+  <p class="empty" id="empty">这个分类下暂时没有故事。</p>
+</main>
+
+<footer>故事中的人物、年代与出处尽量依据可查的史料，属于传说的地方文中已注明。<br>仅供教学使用。</footer>
+
+<script>
+document.getElementById('filters').addEventListener('click', function (e) {
+  var btn = e.target.closest('button');
+  if (!btn) return;
+  this.querySelectorAll('button').forEach(function (b) { b.classList.toggle('on', b === btn); });
+  var cat = btn.dataset.cat, shown = 0;
+  document.querySelectorAll('.card').forEach(function (c) {
+    var show = cat === 'all' || c.dataset.cat === cat;
+    c.classList.toggle('hide', !show);
+    if (show) shown++;
+  });
+  document.getElementById('empty').style.display = shown ? 'none' : 'block';
+});
+</script>
+
+</body>
+</html>

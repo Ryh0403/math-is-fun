@@ -1,38 +1,38 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>高中数学讲义（动画版）</title>
+<title>高中数学 · 讲义与故事汇</title>
 <style>
 * { box-sizing: border-box; }
 body { margin: 0; background: #F3EEE6; color: #2B2724; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; line-height: 1.8; }
-header { background: #FBF6EE; border-bottom: 3px solid #A9713F; padding: 36px 24px 28px; text-align: center; }
-header h1 { margin: 0; font-size: 28px; letter-spacing: 2px; }
+header { background: #FBF6EE; border-bottom: 3px solid #A9713F; padding: 40px 24px 30px; text-align: center; }
+header h1 { margin: 0; font-size: 30px; letter-spacing: 2px; }
 header p { margin: 10px 0 0; color: #8C857D; font-size: 15px; }
-main { max-width: 900px; margin: 0 auto; padding: 28px 16px 60px; display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
-.card { display: block; background: #FDFAF5; border: 1px solid #E9DAC7; border-radius: 10px; padding: 24px 26px; text-decoration: none; color: #2B2724; box-shadow: 0 4px 18px rgba(60,40,20,.08); }
-.card:hover { border-color: #A9713F; }
-.card h2 { margin: 0 0 8px; font-size: 22px; color: #9C6634; }
-.card p { margin: 6px 0; font-size: 14px; color: #595959; }
-.card .go { display: inline-block; margin-top: 12px; color: #fff; background: #9C6634; border-radius: 4px; padding: 6px 16px; font-size: 14px; }
+main { max-width: 900px; margin: 0 auto; padding: 36px 16px 60px; display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+.card { display: block; background: #FDFAF5; border: 1px solid #E9DAC7; border-radius: 12px; padding: 30px 28px; text-decoration: none; color: #2B2724; box-shadow: 0 4px 18px rgba(60,40,20,.08); transition: transform .12s; }
+.card:hover { border-color: #A9713F; transform: translateY(-2px); }
+.card h2 { margin: 0 0 10px; font-size: 26px; color: #9C6634; }
+.card p { margin: 6px 0; font-size: 15px; color: #595959; }
+.card .go { display: inline-block; margin-top: 14px; color: #fff; background: #9C6634; border-radius: 4px; padding: 7px 18px; font-size: 15px; }
 footer { text-align: center; color: #B3ADA5; font-size: 13px; padding: 0 0 40px; }
 @media (max-width: 700px) { main { grid-template-columns: 1fr; } }
 </style></head>
 <body>
 <header>
-  <h1>高中数学题型方法归纳（动画版）</h1>
-  <p>每类题型按“方法讲解 → 解题流程 → 同类对比 → 真题精讲”展开，例题全部为已核对出处的高考真题，配有可交互动画。</p>
+  <h1>高中数学 · 讲义与故事汇</h1>
+  <p>讲义：按题型归纳方法，配已核对出处的高考真题与交互动画；故事汇：知识点的由来、数学家逸事与数学奇闻。</p>
 </header>
 <main>
-  <a class="card" href="daoshu.html">
-    <h2>导数题型方法归纳</h2>
-    <p>十二类核心题型 · 56 道高考真题完整解析 · 9 个交互动画</p>
-    <p>切线、含参单调性、极值最值、零点、隐零点、恒成立与端点效应、不等式证明、极值点偏移、比大小、同构、任意与存在……</p>
-    <span class="go">进入导数讲义</span>
+  <a class="card" href="jiangyi.html">
+    <h2>讲义</h2>
+    <p>导数题型方法归纳（12 类题型、56 道真题、9 个动画）</p>
+    <p>圆锥曲线题型方法归纳（12 类题型、27 道真题、9 个动画）</p>
+    <span class="go">进入讲义</span>
   </a>
-  <a class="card" href="yuanzhui.html">
-    <h2>圆锥曲线题型方法归纳</h2>
-    <p>十二类核心题型 · 27 道已核对出处的真题 · 9 个交互动画</p>
-    <p>定义与方程、设点设线与联立、轨迹、弦长与焦点弦、中点弦、最值与面积、定点定值、共线向量、角度、双曲线、非对称韦达、存在性问题……</p>
-    <span class="go">进入圆锥曲线讲义</span>
+  <a class="card" href="gushihui/index.html">
+    <h2>故事汇</h2>
+    <p>知识的由来 10 篇 · 数学家逸事 4 篇 · 奇闻异事 6 篇</p>
+    <p>每篇几分钟，读完顺便理解课本。</p>
+    <span class="go">进入故事汇</span>
   </a>
 </main>
 <footer>讲义中的真题均标注年份与卷名，仅供教学使用。</footer>
