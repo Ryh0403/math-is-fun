@@ -608,4 +608,13 @@ const stories = [
   },
 ];
 
+const fs = require("fs");
+const path = require("path");
+
+const dir = path.join(__dirname, "content");
+fs.readdirSync(dir)
+  .filter((f) => f.endsWith(".js"))
+  .sort()
+  .forEach((f) => stories.push(...require(path.join(dir, f))));
+
 module.exports = { CATS, stories };

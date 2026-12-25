@@ -22,6 +22,10 @@ main.home { max-width: 1000px; margin: 0 auto; padding: 28px 16px 60px; }
 .card .go { display: inline-block; margin-top: 14px; color: #fff; background: #9C6634; border-radius: 4px; padding: 6px 16px; font-size: 14px; align-self: flex-start; }
 .card.hide { display: none; }
 .card .chip { align-self: flex-start; }
+.search { display: flex; justify-content: center; align-items: center; gap: 12px; margin-bottom: 22px; }
+.search input { font: inherit; font-size: 14px; color: #2B2724; width: min(460px, 100%); padding: 8px 16px; background: #FDFAF5; border: 1px solid #E9DAC7; border-radius: 20px; outline: none; }
+.search input:focus { border-color: #A9713F; }
+.search span { font-size: 13px; color: #8C857D; min-width: 3em; }
 .empty { display: none; text-align: center; color: #8C857D; }
 
 .chip { display: inline-block; font-size: 12px; line-height: 1.6; padding: 1px 10px; border-radius: 10px; background: #F1E4D3; color: #8A5A2B; }

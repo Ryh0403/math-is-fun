@@ -8,184 +8,851 @@
 <style>.back-home { position:fixed; left:14px; top:14px; z-index:20; background:#9C6634; color:#fff; text-decoration:none; padding:7px 14px; border-radius:20px; font-size:14px; box-shadow:0 2px 8px rgba(0,0,0,.18); } .back-home:hover { background:#7a4f27; }</style><style>
 .brand { display:flex; align-items:center; justify-content:center; gap:16px; flex-wrap:wrap; }
 .logo { width:58px; height:58px; border-radius:16px; background:linear-gradient(135deg,#A9713F,#9C6634 60%,#7a4f27); color:#FBF6EE; font-family:Georgia,"Times New Roman",serif; font-style:italic; font-size:32px; display:flex; align-items:center; justify-content:center; box-shadow:0 6px 16px rgba(156,102,52,.35); transform:rotate(-6deg); }
-.wordmark { font-family:Georgia,"Times New Roman",serif; font-style:italic; font-weight:bold; font-size:40px; letter-spacing:1px; line-height:1.1; background:linear-gradient(90deg,#9C6634,#C98A4B 55%,#9C6634); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.wordmark { font-family:Georgia,"Times New Roman",serif; font-style:italic; font-weight:bold; font-size:32px; letter-spacing:1px; line-height:1.1; background:linear-gradient(90deg,#9C6634,#C98A4B 55%,#9C6634); -webkit-background-clip:text; background-clip:text; color:transparent; }
 .wordmark small { display:block; font-family:"Microsoft YaHei","PingFang SC",sans-serif; font-style:normal; font-weight:normal; font-size:14px; letter-spacing:6px; color:#8C857D; margin-top:6px; -webkit-text-fill-color:#8C857D; }
-header .sub { margin-top:12px; }
 </style></head>
 <body><a class="back-home" href="../index.html">← 返回入口页</a>
 
-<header class="site"><div class="brand"><div class="logo">π</div><div class="wordmark" style="font-size:32px">Math is Fun<small>故事汇</small></div></div><div style="height:10px"></div>
+<header class="site"><div class="brand"><div class="logo">π</div><div class="wordmark">Math is Fun<small>故事汇</small></div></div><div style="height:10px"></div>
   <h1><a href="index.html">高中数学故事汇</a></h1>
   <p class="sub">知识点的由来、数学家的逸事、与数学有关的奇闻异事，每篇几分钟，读完顺便理解课本。</p>
 </header>
 
 <main class="home">
   <div class="filters" id="filters">
-    <button class="on" data-cat="all">全部 20</button>
-    <button data-cat="origin">知识的由来 10</button>
-    <button data-cat="people">数学家逸事 4</button>
-    <button data-cat="odd">奇闻异事 6</button>
+    <button class="on" data-cat="all">全部 113</button>
+    <button data-cat="origin">知识的由来 52</button>
+    <button data-cat="people">数学家逸事 24</button>
+    <button data-cat="odd">奇闻异事 37</button>
+  </div>
+  <div class="search">
+    <input id="search" type="search" placeholder="搜索标题、知识点或关键词，例如：高斯、圆周率" autocomplete="off">
+    <span id="count"></span>
   </div>
   <div class="grid" id="grid">
-  <a class="card" href="stories/zuobiao.html" data-cat="origin" data-i="0">
+  <a class="card" href="stories/zuobiao.html" data-cat="origin" data-text="直角坐标系：一只苍蝇引发的传说 数与形是怎么走到一起的？答案藏在 1637 年的一本附录里。 解析几何 函数图像 直线与圆锥曲线">
     <span class="chip origin">知识的由来</span>
     <h2>直角坐标系：一只苍蝇引发的传说</h2>
     <p>数与形是怎么走到一起的？答案藏在 1637 年的一本附录里。</p>
     <p class="tags">相关知识点：解析几何 · 函数图像 · 直线与圆锥曲线</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/yuanzhui.html" data-cat="origin" data-i="1">
+  <a class="card" href="stories/yuanzhui.html" data-cat="origin" data-text="圆锥曲线的名字是怎么来的 椭圆、抛物线、双曲线，这三个名字原本说的是“缺一点”“正好”“多出来”。 椭圆 双曲线 抛物线">
     <span class="chip origin">知识的由来</span>
     <h2>圆锥曲线的名字是怎么来的</h2>
     <p>椭圆、抛物线、双曲线，这三个名字原本说的是“缺一点”“正好”“多出来”。</p>
     <p class="tags">相关知识点：椭圆 · 双曲线 · 抛物线</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/xushu.html" data-cat="origin" data-i="2">
+  <a class="card" href="stories/xushu.html" data-cat="origin" data-text="虚数：一个“不存在”的数 它刚出现时被当作“诡辩的量”，过了两百多年才被承认是一个数。 复数 实数 方程的根">
     <span class="chip origin">知识的由来</span>
     <h2>虚数：一个“不存在”的数</h2>
     <p>它刚出现时被当作“诡辩的量”，过了两百多年才被承认是一个数。</p>
     <p class="tags">相关知识点：复数 · 实数 · 方程的根</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/duishu.html" data-cat="origin" data-i="3">
+  <a class="card" href="stories/duishu.html" data-cat="origin" data-text="对数：让天文学家延寿的发明 它把乘除变成加减，把几天的苦差事变成查表。 对数 指数 等比数列">
     <span class="chip origin">知识的由来</span>
     <h2>对数：让天文学家延寿的发明</h2>
     <p>它把乘除变成加减，把几天的苦差事变成查表。</p>
     <p class="tags">相关知识点：对数 · 指数 · 等比数列</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/yanghui.html" data-cat="origin" data-i="4">
+  <a class="card" href="stories/yanghui.html" data-cat="origin" data-text="杨辉三角：比帕斯卡早了六百年 一张数字金字塔，中国、伊朗和欧洲都把它写进了书里。 二项式定理 组合数 数列">
     <span class="chip origin">知识的由来</span>
     <h2>杨辉三角：比帕斯卡早了六百年</h2>
     <p>一张数字金字塔，中国、伊朗和欧洲都把它写进了书里。</p>
     <p class="tags">相关知识点：二项式定理 · 组合数 · 数列</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/e.html" data-cat="origin" data-i="5">
+  <a class="card" href="stories/e.html" data-cat="origin" data-text="e 是怎么冒出来的 它来自一个问题：利息越算越频繁，钱会不会无限多？ 指数函数 数列极限 对数">
     <span class="chip origin">知识的由来</span>
     <h2>e 是怎么冒出来的</h2>
     <p>它来自一个问题：利息越算越频繁，钱会不会无限多？</p>
     <p class="tags">相关知识点：指数函数 · 数列极限 · 对数</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/zhengxian.html" data-cat="odd" data-i="6">
+  <a class="card" href="stories/zhengxian.html" data-cat="odd" data-text="正弦为什么叫“正弦” 这个名字走过一场跨越千年的翻译旅行，中间还夹着一次美丽的误会。 三角函数 单位圆">
     <span class="chip odd">奇闻异事</span>
     <h2>正弦为什么叫“正弦”</h2>
     <p>这个名字走过一场跨越千年的翻译旅行，中间还夹着一次美丽的误会。</p>
     <p class="tags">相关知识点：三角函数 · 单位圆</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/daoshu.html" data-cat="origin" data-i="7">
+  <a class="card" href="stories/daoshu.html" data-cat="origin" data-text="导数是谁发明的：牛顿与莱布尼茨 两个人的发现几乎同时，符号却各用各的，还为此争了一百多年。 导数 微积分 函数">
     <span class="chip origin">知识的由来</span>
     <h2>导数是谁发明的：牛顿与莱布尼茨</h2>
     <p>两个人的发现几乎同时，符号却各用各的，还为此争了一百多年。</p>
     <p class="tags">相关知识点：导数 · 微积分 · 函数</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/gaosi-qiuhe.html" data-cat="people" data-i="8">
+  <a class="card" href="stories/gaosi-qiuhe.html" data-cat="people" data-text="高斯与 1 加到 100 一个十岁孩子的妙解，是数学史上被引用最多的童年故事。 等差数列 数列求和">
     <span class="chip people">数学家逸事</span>
     <h2>高斯与 1 加到 100</h2>
     <p>一个十岁孩子的妙解，是数学史上被引用最多的童年故事。</p>
     <p class="tags">相关知识点：等差数列 · 数列求和</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/zhengshiqi.html" data-cat="people" data-i="9">
+  <a class="card" href="stories/zhengshiqi.html" data-cat="people" data-text="高斯与正十七边形 一个清晨的发现，让世界少了一位语言学家，多了一位“数学王子”。 素数 正多边形 尺规作图">
     <span class="chip people">数学家逸事</span>
     <h2>高斯与正十七边形</h2>
     <p>一个清晨的发现，让世界少了一位语言学家，多了一位“数学王子”。</p>
     <p class="tags">相关知识点：素数 · 正多边形 · 尺规作图</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/fen-duzhu.html" data-cat="people" data-i="10">
+  <a class="card" href="stories/fen-duzhu.html" data-cat="people" data-text="分赌注问题：概率论诞生于赌桌 一位赌徒的难题，让两位数学家通了三个月的信。 概率 数学期望 组合">
     <span class="chip people">数学家逸事</span>
     <h2>分赌注问题：概率论诞生于赌桌</h2>
     <p>一位赌徒的难题，让两位数学家通了三个月的信。</p>
     <p class="tags">相关知识点：概率 · 数学期望 · 组合</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/qiqiao.html" data-cat="odd" data-i="11">
+  <a class="card" href="stories/qiqiao.html" data-cat="odd" data-text="七桥问题：一次散步开创了一门学科 能不能一次走遍七座桥？欧拉说不能，而且告诉了你是为什么。 图论 一笔画 逻辑推理">
     <span class="chip odd">奇闻异事</span>
     <h2>七桥问题：一次散步开创了一门学科</h2>
     <p>能不能一次走遍七座桥？欧拉说不能，而且告诉了你是为什么。</p>
     <p class="tags">相关知识点：图论 · 一笔画 · 逻辑推理</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/wulishu.html" data-cat="odd" data-i="12">
+  <a class="card" href="stories/wulishu.html" data-cat="odd" data-text="无理数的发现与“万物皆数” 一个简单的正方形，动摇了一个学派的信仰。 实数 根式 反证法">
     <span class="chip odd">奇闻异事</span>
     <h2>无理数的发现与“万物皆数”</h2>
     <p>一个简单的正方形，动摇了一个学派的信仰。</p>
     <p class="tags">相关知识点：实数 · 根式 · 反证法</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/geyuan.html" data-cat="origin" data-i="13">
+  <a class="card" href="stories/geyuan.html" data-cat="origin" data-text="割圆术：从刘徽到祖冲之 “割之弥细，所失弥少”，一千七百年前，一位中国数学家说出了极限的思想。 圆周率 极限 数列">
     <span class="chip origin">知识的由来</span>
     <h2>割圆术：从刘徽到祖冲之</h2>
     <p>“割之弥细，所失弥少”，一千七百年前，一位中国数学家说出了极限的思想。</p>
     <p class="tags">相关知识点：圆周率 · 极限 · 数列</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/zenuo.html" data-cat="odd" data-i="14">
+  <a class="card" href="stories/zenuo.html" data-cat="odd" data-text="芝诺悖论：阿基里斯为什么追不上乌龟 两千多年前的一个问题，高中数学的等比数列就能回答。 等比数列 数列极限 无限">
     <span class="chip odd">奇闻异事</span>
     <h2>芝诺悖论：阿基里斯为什么追不上乌龟</h2>
     <p>两千多年前的一个问题，高中数学的等比数列就能回答。</p>
     <p class="tags">相关知识点：等比数列 · 数列极限 · 无限</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/feima.html" data-cat="odd" data-i="15">
+  <a class="card" href="stories/feima.html" data-cat="odd" data-text="费马大定理：页边上的三百年难题 一句“这里空白太小，写不下”，让数学家忙了 358 年。 勾股定理 不等式 推理与证明">
     <span class="chip odd">奇闻异事</span>
     <h2>费马大定理：页边上的三百年难题</h2>
     <p>一句“这里空白太小，写不下”，让数学家忙了 358 年。</p>
     <p class="tags">相关知识点：勾股定理 · 不等式 · 推理与证明</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/luosu.html" data-cat="origin" data-i="16">
+  <a class="card" href="stories/luosu.html" data-cat="origin" data-text="罗素悖论：理发师该不该给自己刮脸 高中数学的第一课是集合，而集合本身也曾遇到一场危机。 集合 逻辑 反证法">
     <span class="chip origin">知识的由来</span>
     <h2>罗素悖论：理发师该不该给自己刮脸</h2>
     <p>高中数学的第一课是集合，而集合本身也曾遇到一场危机。</p>
     <p class="tags">相关知识点：集合 · 逻辑 · 反证法</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/xiangliang.html" data-cat="origin" data-i="17">
+  <a class="card" href="stories/xiangliang.html" data-cat="origin" data-text="向量从哪里来：哈密顿在桥上刻下的公式 一位数学家散步时想通了一个问题，把公式刻在了桥头的石头上。 向量 复数 平面向量">
     <span class="chip origin">知识的由来</span>
     <h2>向量从哪里来：哈密顿在桥上刻下的公式</h2>
     <p>一位数学家散步时想通了一个问题，把公式刻在了桥头的石头上。</p>
     <p class="tags">相关知识点：向量 · 复数 · 平面向量</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/huigui.html" data-cat="odd" data-i="18">
+  <a class="card" href="stories/huigui.html" data-cat="odd" data-text="“回归”的名字从哪里来 统计里的“回归”，原本说的是身高向平均值“退回”。 统计 回归 正态分布">
     <span class="chip odd">奇闻异事</span>
     <h2>“回归”的名字从哪里来</h2>
     <p>统计里的“回归”，原本说的是身高向平均值“退回”。</p>
     <p class="tags">相关知识点：统计 · 回归 · 正态分布</p>
     <span class="go">阅读故事</span>
   </a>
-  <a class="card" href="stories/chenjingrun.html" data-cat="people" data-i="19">
+  <a class="card" href="stories/chenjingrun.html" data-cat="people" data-text="陈景润与“1 + 2” 它不是一道加法题，而是距离哥德巴赫猜想最近的一步。 素数 数论 推理与证明">
     <span class="chip people">数学家逸事</span>
     <h2>陈景润与“1 + 2”</h2>
     <p>它不是一道加法题，而是距离哥德巴赫猜想最近的一步。</p>
     <p class="tags">相关知识点：素数 · 数论 · 推理与证明</p>
     <span class="go">阅读故事</span>
   </a>
+  <a class="card" href="stories/zero.html" data-cat="origin" data-text="零：从占位符到数字 它花了上千年时间，才从“这里什么都没有”变成一个可以被计算的数。 集合 自然数 数的扩充">
+    <span class="chip origin">知识的由来</span>
+    <h2>零：从占位符到数字</h2>
+    <p>它花了上千年时间，才从“这里什么都没有”变成一个可以被计算的数。</p>
+    <p class="tags">相关知识点：集合 · 自然数 · 数的扩充</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/fushu.html" data-cat="origin" data-text="负数：从“欠的量”到数轴的另一边 中国数学家用红黑两色算筹区分正负，比欧洲早了一千多年。 实数 数轴 一次方程组">
+    <span class="chip origin">知识的由来</span>
+    <h2>负数：从“欠的量”到数轴的另一边</h2>
+    <p>中国数学家用红黑两色算筹区分正负，比欧洲早了一千多年。</p>
+    <p class="tags">相关知识点：实数 · 数轴 · 一次方程组</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/xiaoshu.html" data-cat="origin" data-text="小数：没有名字的“微数” 刘徽在开方时遇到除不尽的情形，想出了退位继续求的办法。 实数 小数 开方">
+    <span class="chip origin">知识的由来</span>
+    <h2>小数：没有名字的“微数”</h2>
+    <p>刘徽在开方时遇到除不尽的情形，想出了退位继续求的办法。</p>
+    <p class="tags">相关知识点：实数 · 小数 · 开方</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/jishufa.html" data-cat="origin" data-text="阿拉伯数字是印度人发明的 今天最通用的记数法，曾经被欧洲一些城市明令禁止使用。 进制 算法 计数">
+    <span class="chip origin">知识的由来</span>
+    <h2>阿拉伯数字是印度人发明的</h2>
+    <p>今天最通用的记数法，曾经被欧洲一些城市明令禁止使用。</p>
+    <p class="tags">相关知识点：进制 · 算法 · 计数</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/daishu-yici.html" data-cat="origin" data-text="“代数”和“算法”这两个词从哪里来 它们都来自九世纪巴格达一位数学家的书名和名字。 代数 方程 数学符号">
+    <span class="chip origin">知识的由来</span>
+    <h2>“代数”和“算法”这两个词从哪里来</h2>
+    <p>它们都来自九世纪巴格达一位数学家的书名和名字。</p>
+    <p class="tags">相关知识点：代数 · 方程 · 数学符号</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/fuhao.html" data-cat="origin" data-text="等号为什么是两条平行线 发明它的人说：世界上没有比两条平行线更相等的东西了。 数学符号 等式 不等式">
+    <span class="chip origin">知识的由来</span>
+    <h2>等号为什么是两条平行线</h2>
+    <p>发明它的人说：世界上没有比两条平行线更相等的东西了。</p>
+    <p class="tags">相关知识点：数学符号 · 等式 · 不等式</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/zhishu-fuhao.html" data-cat="origin" data-text="上标记法的由来 在它出现之前，人们要用不同的名字称呼平方、立方和更高的幂。 指数幂运算 数学符号">
+    <span class="chip origin">知识的由来</span>
+    <h2>上标记法的由来</h2>
+    <p>在它出现之前，人们要用不同的名字称呼平方、立方和更高的幂。</p>
+    <p class="tags">相关知识点：指数幂运算 · 数学符号</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/pi-fuhao.html" data-cat="origin" data-text="π 这个符号是谁选的 在它之前，圆周率有各种写法，直到一位教师和欧拉先后使用了同一个希腊字母。 圆周率 数学符号">
+    <span class="chip origin">知识的由来</span>
+    <h2>π 这个符号是谁选的</h2>
+    <p>在它之前，圆周率有各种写法，直到一位教师和欧拉先后使用了同一个希腊字母。</p>
+    <p class="tags">相关知识点：圆周率 · 数学符号</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/hanshu.html" data-cat="origin" data-text="“函数”这个词是怎么来的 它的中文译名只有一句话，却把两种变量的依存关系说得很准。 函数 对应关系 映射">
+    <span class="chip origin">知识的由来</span>
+    <h2>“函数”这个词是怎么来的</h2>
+    <p>它的中文译名只有一句话，却把两种变量的依存关系说得很准。</p>
+    <p class="tags">相关知识点：函数 · 对应关系 · 映射</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/weida.html" data-cat="origin" data-text="韦达：用字母表示数的律师 他让方程从“某个具体的题目”变成了“一类问题的通用解法”。 韦达定理 方程的根与系数 数学符号">
+    <span class="chip origin">知识的由来</span>
+    <h2>韦达：用字母表示数的律师</h2>
+    <p>他让方程从“某个具体的题目”变成了“一类问题的通用解法”。</p>
+    <p class="tags">相关知识点：韦达定理 · 方程的根与系数 · 数学符号</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/peishifa.html" data-cat="origin" data-text="“配方”：一个四千年前的老办法 古巴比伦人就会解二次方程，他们的步骤和今天的配方法如出一辙。 一元二次方程 配方法 完全平方公式">
+    <span class="chip origin">知识的由来</span>
+    <h2>“配方”：一个四千年前的老办法</h2>
+    <p>古巴比伦人就会解二次方程，他们的步骤和今天的配方法如出一辙。</p>
+    <p class="tags">相关知识点：一元二次方程 · 配方法 · 完全平方公式</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/chengfa-gongshi.html" data-cat="origin" data-text="乘法公式最早是画出来的 在没有字母符号的年代，人们用正方形和矩形的面积来说明它们。 完全平方公式 平方差公式 数形结合">
+    <span class="chip origin">知识的由来</span>
+    <h2>乘法公式最早是画出来的</h2>
+    <p>在没有字母符号的年代，人们用正方形和矩形的面积来说明它们。</p>
+    <p class="tags">相关知识点：完全平方公式 · 平方差公式 · 数形结合</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/sunzi-dingli.html" data-cat="origin" data-text="中国剩余定理：“物不知数” 一道数物品的题目，后来成了数论里一条重要定理的名字。 整除 同余 数论">
+    <span class="chip origin">知识的由来</span>
+    <h2>中国剩余定理：“物不知数”</h2>
+    <p>一道数物品的题目，后来成了数论里一条重要定理的名字。</p>
+    <p class="tags">相关知识点：整除 · 同余 · 数论</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/tianyuan.html" data-cat="origin" data-text="“立天元一”：中国古代的未知数 宋元数学家用一个专门的字来表示未知数，比欧洲的符号代数早了几百年。 方程 数学符号 多项式">
+    <span class="chip origin">知识的由来</span>
+    <h2>“立天元一”：中国古代的未知数</h2>
+    <p>宋元数学家用一个专门的字来表示未知数，比欧洲的符号代数早了几百年。</p>
+    <p class="tags">相关知识点：方程 · 数学符号 · 多项式</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/qinjiushao.html" data-cat="origin" data-text="秦九韶：高次方程的数值解法 他的“正负开方术”比西方同类方法早了五百多年。 方程 二分法 算法">
+    <span class="chip origin">知识的由来</span>
+    <h2>秦九韶：高次方程的数值解法</h2>
+    <p>他的“正负开方术”比西方同类方法早了五百多年。</p>
+    <p class="tags">相关知识点：方程 · 二分法 · 算法</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/jitu-tonglong.html" data-cat="origin" data-text="鸡兔同笼：一道流传一千多年的题 古人的解法只有四句口诀，比列方程组还要快。 一次方程组 假设法 整数运算">
+    <span class="chip origin">知识的由来</span>
+    <h2>鸡兔同笼：一道流传一千多年的题</h2>
+    <p>古人的解法只有四句口诀，比列方程组还要快。</p>
+    <p class="tags">相关知识点：一次方程组 · 假设法 · 整数运算</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/guinafa.html" data-cat="origin" data-text="数学归纳法的来历 多米诺骨牌的比喻很直观，但严格的方法是逐步形成的。 数学归纳法 数列 证明">
+    <span class="chip origin">知识的由来</span>
+    <h2>数学归纳法的来历</h2>
+    <p>多米诺骨牌的比喻很直观，但严格的方法是逐步形成的。</p>
+    <p class="tags">相关知识点：数学归纳法 · 数列 · 证明</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/paile-zuhe.html" data-cat="origin" data-text="排列组合：从掷骰子到阶乘 数一数有多少种可能，这件事最早是赌徒们关心的。 计数原理 排列组合 递推数列">
+    <span class="chip origin">知识的由来</span>
+    <h2>排列组合：从掷骰子到阶乘</h2>
+    <p>数一数有多少种可能，这件事最早是赌徒们关心的。</p>
+    <p class="tags">相关知识点：计数原理 · 排列组合 · 递推数列</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/niudun-erxiangshi.html" data-cat="origin" data-text="牛顿与广义二项式定理 把指数从正整数推广到分数和负数，成了发明微积分的第一步。 二项式定理 数列极限 微积分">
+    <span class="chip origin">知识的由来</span>
+    <h2>牛顿与广义二项式定理</h2>
+    <p>把指数从正整数推广到分数和负数，成了发明微积分的第一步。</p>
+    <p class="tags">相关知识点：二项式定理 · 数列极限 · 微积分</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/erjinzhi.html" data-cat="origin" data-text="二进制与六十四卦 莱布尼茨发明二进制后，在一封来自中国的书信里看到了熟悉的图形。 进制 算法 计数">
+    <span class="chip origin">知识的由来</span>
+    <h2>二进制与六十四卦</h2>
+    <p>莱布尼茨发明二进制后，在一封来自中国的书信里看到了熟悉的图形。</p>
+    <p class="tags">相关知识点：进制 · 算法 · 计数</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/ling-ziranshu.html" data-cat="origin" data-text="0 是自然数吗 这个让很多人意外的问题，答案是：它取决于约定。 集合 自然数 数的概念">
+    <span class="chip origin">知识的由来</span>
+    <h2>0 是自然数吗</h2>
+    <p>这个让很多人意外的问题，答案是：它取决于约定。</p>
+    <p class="tags">相关知识点：集合 · 自然数 · 数的概念</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/tuzi.html" data-cat="origin" data-text="斐波那契的兔子问题 一道关于兔子繁殖的题目，留下了一串出现在花瓣、松果和向日葵里的数。 数列 递推公式 数列极限">
+    <span class="chip origin">知识的由来</span>
+    <h2>斐波那契的兔子问题</h2>
+    <p>一道关于兔子繁殖的题目，留下了一串出现在花瓣、松果和向日葵里的数。</p>
+    <p class="tags">相关知识点：数列 · 递推公式 · 数列极限</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/gougu-dingli.html" data-cat="origin" data-text="勾股定理：周公与商高的对话 在中国，这条定理的名字来自直角三角形两条直角边的古称。 勾股定理 解三角形 数学文化">
+    <span class="chip origin">知识的由来</span>
+    <h2>勾股定理：周公与商高的对话</h2>
+    <p>在中国，这条定理的名字来自直角三角形两条直角边的古称。</p>
+    <p class="tags">相关知识点：勾股定理 · 解三角形 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/huangjin-fenge.html" data-cat="origin" data-text="黄金分割：欧几里得的“中末比” 一条线段分成长短两段，怎样分才最“美”？这个问题的答案是一个无理数。 黄金分割 一元二次方程 数列极限">
+    <span class="chip origin">知识的由来</span>
+    <h2>黄金分割：欧几里得的“中末比”</h2>
+    <p>一条线段分成长短两段，怎样分才最“美”？这个问题的答案是一个无理数。</p>
+    <p class="tags">相关知识点：黄金分割 · 一元二次方程 · 数列极限</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/jihe-yuanben.html" data-cat="origin" data-text="《几何原本》：从五条公设出发 两千多年来发行量仅次于《圣经》的一本书，中文书名里的“几何”另有来历。 公理 逻辑推理 平面几何">
+    <span class="chip origin">知识的由来</span>
+    <h2>《几何原本》：从五条公设出发</h2>
+    <p>两千多年来发行量仅次于《圣经》的一本书，中文书名里的“几何”另有来历。</p>
+    <p class="tags">相关知识点：公理 · 逻辑推理 · 平面几何</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/sanjiaoxing-neijiao.html" data-cat="origin" data-text="三角形内角和为什么是 180° 这个看似天经地义的结论，其实依赖于一条特殊的公设。 平面几何 平行线 逻辑推理">
+    <span class="chip origin">知识的由来</span>
+    <h2>三角形内角和为什么是 180°</h2>
+    <p>这个看似天经地义的结论，其实依赖于一条特殊的公设。</p>
+    <p class="tags">相关知识点：平面几何 · 平行线 · 逻辑推理</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/feiou-jihe.html" data-cat="origin" data-text="平行线真的只有一条吗 当数学家放弃这条“常识”时，一种新的几何诞生了。 平行线 平面几何 数学文化">
+    <span class="chip origin">知识的由来</span>
+    <h2>平行线真的只有一条吗</h2>
+    <p>当数学家放弃这条“常识”时，一种新的几何诞生了。</p>
+    <p class="tags">相关知识点：平行线 · 平面几何 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/dengzhou-wenti.html" data-cat="origin" data-text="等周问题：一张牛皮围出的城市 周长一定时，哪种图形的面积最大？答案是圆。 圆 最值 不等式">
+    <span class="chip origin">知识的由来</span>
+    <h2>等周问题：一张牛皮围出的城市</h2>
+    <p>周长一定时，哪种图形的面积最大？答案是圆。</p>
+    <p class="tags">相关知识点：圆 · 最值 · 不等式</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/zugeng-yuanli.html" data-cat="origin" data-text="祖暅原理：早了一千一百年的发现 “幂势既同，则积不容异”，一句话说出了求体积的重要方法。 立体几何 球的体积 微积分">
+    <span class="chip origin">知识的由来</span>
+    <h2>祖暅原理：早了一千一百年的发现</h2>
+    <p>“幂势既同，则积不容异”，一句话说出了求体积的重要方法。</p>
+    <p class="tags">相关知识点：立体几何 · 球的体积 · 微积分</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/duomianti-oula.html" data-cat="origin" data-text="多面体的顶点、棱和面 任何一个简单多面体，这三个数之间都藏着同一个等式。 多面体 立体几何 推理与证明">
+    <span class="chip origin">知识的由来</span>
+    <h2>多面体的顶点、棱和面</h2>
+    <p>任何一个简单多面体，这三个数之间都藏着同一个等式。</p>
+    <p class="tags">相关知识点：多面体 · 立体几何 · 推理与证明</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/huanfang.html" data-cat="origin" data-text="幻方：从“洛书”到丢勒的版画 把数字排进方格，让每行每列的和都相等，这个游戏玩了几千年。 等差数列 整数运算 数学文化">
+    <span class="chip origin">知识的由来</span>
+    <h2>幻方：从“洛书”到丢勒的版画</h2>
+    <p>把数字排进方格，让每行每列的和都相等，这个游戏玩了几千年。</p>
+    <p class="tags">相关知识点：等差数列 · 整数运算 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/celiang-gao.html" data-cat="origin" data-text="怎样测量够不着的高度 从金字塔到海岛，相似三角形是最古老的测量工具。 相似三角形 解三角形 数学建模">
+    <span class="chip origin">知识的由来</span>
+    <h2>怎样测量够不着的高度</h2>
+    <p>从金字塔到海岛，相似三角形是最古老的测量工具。</p>
+    <p class="tags">相关知识点：相似三角形 · 解三角形 · 数学建模</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/diqiu-zhouchang.html" data-cat="origin" data-text="两千多年前怎样测量地球 一根木棍的影子，加上一段路程，就足以算出地球的周长。 弧度制 圆 数学建模">
+    <span class="chip origin">知识的由来</span>
+    <h2>两千多年前怎样测量地球</h2>
+    <p>一根木棍的影子，加上一段路程，就足以算出地球的周长。</p>
+    <p class="tags">相关知识点：弧度制 · 圆 · 数学建模</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/hudu-zhi.html" data-cat="origin" data-text="为什么要有弧度制 一个圆周是 360°，也约是 6.28 弧度。后者为什么更“自然”？ 弧度制 任意角 扇形面积">
+    <span class="chip origin">知识的由来</span>
+    <h2>为什么要有弧度制</h2>
+    <p>一个圆周是 360°，也约是 6.28 弧度。后者为什么更“自然”？</p>
+    <p class="tags">相关知识点：弧度制 · 任意角 · 扇形面积</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/liushi-jinzhi.html" data-cat="origin" data-text="为什么一分钟是 60 秒 时针、分针、秒针的进制，是四千年前古巴比伦留下的遗产。 进制 角度制 数学文化">
+    <span class="chip origin">知识的由来</span>
+    <h2>为什么一分钟是 60 秒</h2>
+    <p>时针、分针、秒针的进制，是四千年前古巴比伦留下的遗产。</p>
+    <p class="tags">相关知识点：进制 · 角度制 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/xianbiao.html" data-cat="origin" data-text="三角学：从天上的弦到直角三角形 最早编制三角函数表的，是为了研究星空的天文学家。 三角函数 任意角 数学文化">
+    <span class="chip origin">知识的由来</span>
+    <h2>三角学：从天上的弦到直角三角形</h2>
+    <p>最早编制三角函数表的，是为了研究星空的天文学家。</p>
+    <p class="tags">相关知识点：三角函数 · 任意角 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/tuolemi-dingli.html" data-cat="origin" data-text="托勒密定理：圆内接四边形的秘密 圆内接四边形的对角线，和两组对边之间有一个漂亮的等式。 圆 解三角形 两角和与差">
+    <span class="chip origin">知识的由来</span>
+    <h2>托勒密定理：圆内接四边形的秘密</h2>
+    <p>圆内接四边形的对角线，和两组对边之间有一个漂亮的等式。</p>
+    <p class="tags">相关知识点：圆 · 解三角形 · 两角和与差</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/sanshitu.html" data-cat="origin" data-text="三视图：从修建防御工事而来的学问 把一个立体的东西画在平面上，这门技术最早服务于军事工程。 三视图 立体几何 直观图">
+    <span class="chip origin">知识的由来</span>
+    <h2>三视图：从修建防御工事而来的学问</h2>
+    <p>把一个立体的东西画在平面上，这门技术最早服务于军事工程。</p>
+    <p class="tags">相关知识点：三视图 · 立体几何 · 直观图</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/jizuo-biao.html" data-cat="origin" data-text="极坐标：用“方向和距离”定位置 平面直角坐标系不是唯一的选择，“在东南方向三公里处”也是一种坐标。 极坐标 参数方程 数学文化">
+    <span class="chip origin">知识的由来</span>
+    <h2>极坐标：用“方向和距离”定位置</h2>
+    <p>平面直角坐标系不是唯一的选择，“在东南方向三公里处”也是一种坐标。</p>
+    <p class="tags">相关知识点：极坐标 · 参数方程 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/paowumian-tianxian.html" data-cat="origin" data-text="抛物面天线为什么是那个形状 卫星天线做成“大锅”的形状，是因为抛物线有一个特殊的焦点。 抛物线 圆锥曲线 光学应用">
+    <span class="chip origin">知识的由来</span>
+    <h2>抛物面天线为什么是那个形状</h2>
+    <p>卫星天线做成“大锅”的形状，是因为抛物线有一个特殊的焦点。</p>
+    <p class="tags">相关知识点：抛物线 · 圆锥曲线 · 光学应用</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/duichen-mipu.html" data-cat="origin" data-text="对称的图案只有十七种 不管墙纸、地砖上的花纹多么复杂，真正不同的对称类型只有十七种。 对称 平面几何 数学文化">
+    <span class="chip origin">知识的由来</span>
+    <h2>对称的图案只有十七种</h2>
+    <p>不管墙纸、地砖上的花纹多么复杂，真正不同的对称类型只有十七种。</p>
+    <p class="tags">相关知识点：对称 · 平面几何 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/mobius-dai.html" data-cat="odd" data-text="莫比乌斯带：只有一个面的纸带 把纸带扭转半圈再粘起来，就得到一个只有一个面、只有一条边的曲面。 拓扑 空间几何 数学实验">
+    <span class="chip odd">奇闻异事</span>
+    <h2>莫比乌斯带：只有一个面的纸带</h2>
+    <p>把纸带扭转半圈再粘起来，就得到一个只有一个面、只有一条边的曲面。</p>
+    <p class="tags">相关知识点：拓扑 · 空间几何 · 数学实验</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/kehe-xuehua.html" data-cat="origin" data-text="科赫雪花：周长无限，面积有限 一条曲线可以无限长，却能围住一块面积有限的区域。 数列极限 等比数列 分形">
+    <span class="chip origin">知识的由来</span>
+    <h2>科赫雪花：周长无限，面积有限</h2>
+    <p>一条曲线可以无限长，却能围住一块面积有限的区域。</p>
+    <p class="tags">相关知识点：数列极限 · 等比数列 · 分形</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/shiming-oula.html" data-cat="people" data-text="失明的欧拉 他在双目失明之后写出的论文，比大多数数学家一生的著作还多。 数学文化 函数 复数">
+    <span class="chip people">数学家逸事</span>
+    <h2>失明的欧拉</h2>
+    <p>他在双目失明之后写出的论文，比大多数数学家一生的著作还多。</p>
+    <p class="tags">相关知识点：数学文化 · 函数 · 复数</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/ajimide-zhisi.html" data-cat="people" data-text="阿基米德之死 一座城池陷落的那一天，古代最伟大的数学家之一失去了生命。 数学文化 圆 球的体积">
+    <span class="chip people">数学家逸事</span>
+    <h2>阿基米德之死</h2>
+    <p>一座城池陷落的那一天，古代最伟大的数学家之一失去了生命。</p>
+    <p class="tags">相关知识点：数学文化 · 圆 · 球的体积</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/niudun-pingguo.html" data-cat="people" data-text="牛顿的苹果 苹果落地是真实发生过的，但真正的工作从那之后才开始。 数学建模 数学文化 科学精神">
+    <span class="chip people">数学家逸事</span>
+    <h2>牛顿的苹果</h2>
+    <p>苹果落地是真实发生过的，但真正的工作从那之后才开始。</p>
+    <p class="tags">相关知识点：数学建模 · 数学文化 · 科学精神</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/haibian-shibei.html" data-cat="people" data-text="牛顿：在海边玩耍的孩子 牛顿晚年对自己的一生，做过这样一个比喻。 数学文化 科学精神">
+    <span class="chip people">数学家逸事</span>
+    <h2>牛顿：在海边玩耍的孩子</h2>
+    <p>牛顿晚年对自己的一生，做过这样一个比喻。</p>
+    <p class="tags">相关知识点：数学文化 · 科学精神</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/gaosi-tongnian.html" data-cat="people" data-text="高斯的童年与他的座右铭 他三岁那年就纠正过父亲的账目，成名后的座右铭只有一句话。 数学文化 等差数列">
+    <span class="chip people">数学家逸事</span>
+    <h2>高斯的童年与他的座右铭</h2>
+    <p>他三岁那年就纠正过父亲的账目，成名后的座右铭只有一句话。</p>
+    <p class="tags">相关知识点：数学文化 · 等差数列</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/lamazujin-1729.html" data-cat="people" data-text="拉马努金与 1729 “这个数看上去很无趣。”话音刚落，这个判断就被推翻了。 整数 数论 数学文化">
+    <span class="chip people">数学家逸事</span>
+    <h2>拉马努金与 1729</h2>
+    <p>“这个数看上去很无趣。”话音刚落，这个判断就被推翻了。</p>
+    <p class="tags">相关知识点：整数 · 数论 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/hua-luogeng.html" data-cat="people" data-text="华罗庚：从杂货铺到清华 只有初中学历，他靠一篇论文走进了清华大学。 数学文化 方程 科学精神">
+    <span class="chip people">数学家逸事</span>
+    <h2>华罗庚：从杂货铺到清华</h2>
+    <p>只有初中学历，他靠一篇论文走进了清华大学。</p>
+    <p class="tags">相关知识点：数学文化 · 方程 · 科学精神</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/abeier.html" data-cat="people" data-text="阿贝尔：五次方程没有求根公式 他证明了一个否定性的结论，却没能活着看到自己被承认。 方程 函数 数学文化">
+    <span class="chip people">数学家逸事</span>
+    <h2>阿贝尔：五次方程没有求根公式</h2>
+    <p>他证明了一个否定性的结论，却没能活着看到自己被承认。</p>
+    <p class="tags">相关知识点：方程 · 函数 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/qialuowa.html" data-cat="people" data-text="伽罗瓦：决斗前夜的信 一个 20 岁的年轻人在生命的最后一个夜晚，写下了数学史上最重要的手稿之一。 方程 集合 数学文化">
+    <span class="chip people">数学家逸事</span>
+    <h2>伽罗瓦：决斗前夜的信</h2>
+    <p>一个 20 岁的年轻人在生命的最后一个夜晚，写下了数学史上最重要的手稿之一。</p>
+    <p class="tags">相关知识点：方程 · 集合 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/shaonian-pasika.html" data-cat="people" data-text="少年帕斯卡 父亲不让他过早学几何，他用木炭在地砖上自己发现了三角形内角和。 平面几何 圆锥曲线 数学文化">
+    <span class="chip people">数学家逸事</span>
+    <h2>少年帕斯卡</h2>
+    <p>父亲不让他过早学几何，他用木炭在地砖上自己发现了三角形内角和。</p>
+    <p class="tags">相关知识点：平面几何 · 圆锥曲线 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/diufantu-nianling.html" data-cat="people" data-text="丢番图的年龄 一道纪念数学家丢番图的谜题诗，本身就是一道一元一次方程应用题。 一元一次方程 数学文化">
+    <span class="chip people">数学家逸事</span>
+    <h2>丢番图的年龄</h2>
+    <p>一道纪念数学家丢番图的谜题诗，本身就是一道一元一次方程应用题。</p>
+    <p class="tags">相关知识点：一元一次方程 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/feima-dian.html" data-cat="people" data-text="费马点：到三个顶点距离之和最小的点 在三角形所在平面内找一点，使它到三个顶点的距离之和最小。 解三角形 最值问题 平面几何">
+    <span class="chip people">数学家逸事</span>
+    <h2>费马点：到三个顶点距离之和最小的点</h2>
+    <p>在三角形所在平面内找一点，使它到三个顶点的距离之和最小。</p>
+    <p class="tags">相关知识点：解三角形 · 最值问题 · 平面几何</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/aierduoshi.html" data-cat="people" data-text="埃尔德什：把咖啡变成定理的人 他没有固定的住所，一生与五百多人合作发表了论文。 数学文化 图论 数论">
+    <span class="chip people">数学家逸事</span>
+    <h2>埃尔德什：把咖啡变成定理的人</h2>
+    <p>他没有固定的住所，一生与五百多人合作发表了论文。</p>
+    <p class="tags">相关知识点：数学文化 · 图论 · 数论</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/nuote.html" data-cat="people" data-text="诺特：“大学不是澡堂” 20 世纪初，一位女数学家想当大学讲师，遭到了同行的反对。 数学文化 科学精神 集合">
+    <span class="chip people">数学家逸事</span>
+    <h2>诺特：“大学不是澡堂”</h2>
+    <p>20 世纪初，一位女数学家想当大学讲师，遭到了同行的反对。</p>
+    <p class="tags">相关知识点：数学文化 · 科学精神 · 集合</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/kewalieyufusikaya.html" data-cat="people" data-text="科瓦列夫斯卡娅：贴满微积分的儿童房 她小时候住的房间，墙纸上印满了微积分公式。 数学文化 微积分 科学精神">
+    <span class="chip people">数学家逸事</span>
+    <h2>科瓦列夫斯卡娅：贴满微积分的儿童房</h2>
+    <p>她小时候住的房间，墙纸上印满了微积分公式。</p>
+    <p class="tags">相关知识点：数学文化 · 微积分 · 科学精神</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/zhang-yitang.html" data-cat="people" data-text="张益唐：58 岁时的突破 在拿到稳定的教职之前，他做过会计，也在快餐店打过工。 素数 数论 科学精神">
+    <span class="chip people">数学家逸事</span>
+    <h2>张益唐：58 岁时的突破</h2>
+    <p>在拿到稳定的教职之前，他做过会计，也在快餐店打过工。</p>
+    <p class="tags">相关知识点：素数 · 数论 · 科学精神</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/tuling.html" data-cat="people" data-text="图灵：机器能思考吗 计算机科学之父在 1950 年提出了这个问题，至今仍被讨论。 算法 逻辑 数学文化">
+    <span class="chip people">数学家逸事</span>
+    <h2>图灵：机器能思考吗</h2>
+    <p>计算机科学之父在 1950 年提出了这个问题，至今仍被讨论。</p>
+    <p class="tags">相关知识点：算法 · 逻辑 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/tailessi-ganlan.html" data-cat="people" data-text="泰勒斯的橄榄 有人嘲笑哲学不能赚钱，于是他用一次投资做出了回应。 数学文化 数学建模">
+    <span class="chip people">数学家逸事</span>
+    <h2>泰勒斯的橄榄</h2>
+    <p>有人嘲笑哲学不能赚钱，于是他用一次投资做出了回应。</p>
+    <p class="tags">相关知识点：数学文化 · 数学建模</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/napier-gezi.html" data-cat="people" data-text="纳皮尔的鸽子 这位发明对数的数学家，在邻居眼中还是一位会“魔法”的人。 对数 数学文化">
+    <span class="chip people">数学家逸事</span>
+    <h2>纳皮尔的鸽子</h2>
+    <p>这位发明对数的数学家，在邻居眼中还是一位会“魔法”的人。</p>
+    <p class="tags">相关知识点：对数 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/liuhui-muhe.html" data-cat="people" data-text="刘徽：把问题留给后人 他发现了《九章算术》中球体积公式的错误，并坦率地承认自己算不出来。 立体几何 球的体积 数学文化">
+    <span class="chip people">数学家逸事</span>
+    <h2>刘徽：把问题留给后人</h2>
+    <p>他发现了《九章算术》中球体积公式的错误，并坦率地承认自己算不出来。</p>
+    <p class="tags">相关知识点：立体几何 · 球的体积 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/sanmen-wenti.html" data-cat="odd" data-text="三门问题：换还是不换 一位专栏作家给出了答案，收到了近万封反驳信，其中不少署名博士。 条件概率 概率 逻辑推理">
+    <span class="chip odd">奇闻异事</span>
+    <h2>三门问题：换还是不换</h2>
+    <p>一位专栏作家给出了答案，收到了近万封反驳信，其中不少署名博士。</p>
+    <p class="tags">相关知识点：条件概率 · 概率 · 逻辑推理</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/shengri-beilun.html" data-cat="odd" data-text="生日悖论：一个班里有两人同一天过生日 只要 23 个人，就有超过一半的可能性其中两人同一天过生日。 概率 对立事件 计数原理">
+    <span class="chip odd">奇闻异事</span>
+    <h2>生日悖论：一个班里有两人同一天过生日</h2>
+    <p>只要 23 个人，就有超过一半的可能性其中两人同一天过生日。</p>
+    <p class="tags">相关知识点：概率 · 对立事件 · 计数原理</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/dutude-miuwu.html" data-cat="odd" data-text="赌徒的谬误：连出 26 次黑色之后 1913 年，蒙特卡洛的轮盘赌桌上，连续出现了 26 次黑色。 概率 相互独立事件 统计">
+    <span class="chip odd">奇闻异事</span>
+    <h2>赌徒的谬误：连出 26 次黑色之后</h2>
+    <p>1913 年，蒙特卡洛的轮盘赌桌上，连续出现了 26 次黑色。</p>
+    <p class="tags">相关知识点：概率 · 相互独立事件 · 统计</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/xinpusun-beilun.html" data-cat="odd" data-text="辛普森悖论：分组看结论会反过来 整体上看，甲的录取率更高；但分院系来看，乙在每个院系的录取率都不比甲低。 统计 概率 数据分析">
+    <span class="chip odd">奇闻异事</span>
+    <h2>辛普森悖论：分组看结论会反过来</h2>
+    <p>整体上看，甲的录取率更高；但分院系来看，乙在每个院系的录取率都不比甲低。</p>
+    <p class="tags">相关知识点：统计 · 概率 · 数据分析</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/minyao-shibai.html" data-cat="odd" data-text="两百万份问卷的预测错了 一份杂志发出了上千万份问卷，结果却预测错了，而只调查了几万人的机构预测对了。 统计 抽样 数据分析">
+    <span class="chip odd">奇闻异事</span>
+    <h2>两百万份问卷的预测错了</h2>
+    <p>一份杂志发出了上千万份问卷，结果却预测错了，而只调查了几万人的机构预测对了。</p>
+    <p class="tags">相关知识点：统计 · 抽样 · 数据分析</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/qipan-maili.html" data-cat="odd" data-text="棋盘上的麦粒 把麦粒按 1、2、4、8……的规律放到棋盘上，国库也拿不出这么多麦子。 等比数列 指数增长 数列求和">
+    <span class="chip odd">奇闻异事</span>
+    <h2>棋盘上的麦粒</h2>
+    <p>把麦粒按 1、2、4、8……的规律放到棋盘上，国库也拿不出这么多麦子。</p>
+    <p class="tags">相关知识点：等比数列 · 指数增长 · 数列求和</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/hannuota.html" data-cat="odd" data-text="汉诺塔：世界末日的传说 把 64 个圆盘一个一个地移动，需要多长时间？答案是宇宙年龄的几十倍。 递推数列 等比数列 算法">
+    <span class="chip odd">奇闻异事</span>
+    <h2>汉诺塔：世界末日的传说</h2>
+    <p>把 64 个圆盘一个一个地移动，需要多长时间？答案是宇宙年龄的几十倍。</p>
+    <p class="tags">相关知识点：递推数列 · 等比数列 · 算法</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/duizhe-yueqiu.html" data-cat="odd" data-text="把一张纸对折多少次能到月球 一张 0.1 毫米厚的纸，对折 42 次的厚度就超过了地球到月球的距离。 指数增长 等比数列 数学建模">
+    <span class="chip odd">奇闻异事</span>
+    <h2>把一张纸对折多少次能到月球</h2>
+    <p>一张 0.1 毫米厚的纸，对折 42 次的厚度就超过了地球到月球的距离。</p>
+    <p class="tags">相关知识点：指数增长 · 等比数列 · 数学建模</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/cangying-wenti.html" data-cat="odd" data-text="苍蝇问题：两种解法 两列火车之间有一只往返飞行的苍蝇，它一共飞了多远？ 等比数列 数列求和 数学建模">
+    <span class="chip odd">奇闻异事</span>
+    <h2>苍蝇问题：两种解法</h2>
+    <p>两列火车之间有一只往返飞行的苍蝇，它一共飞了多远？</p>
+    <p class="tags">相关知识点：等比数列 · 数列求和 · 数学建模</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/sese-dingli.html" data-cat="odd" data-text="四色定理：一个错了十一年的“证明” 给地图涂色，让相邻的地区颜色不同，四种颜色够不够？ 图论 推理与证明 数学文化">
+    <span class="chip odd">奇闻异事</span>
+    <h2>四色定理：一个错了十一年的“证明”</h2>
+    <p>给地图涂色，让相邻的地区颜色不同，四种颜色够不够？</p>
+    <p class="tags">相关知识点：图论 · 推理与证明 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/geding-buwanzheng.html" data-cat="odd" data-text="哥德尔：数学能否证明一切 一位 25 岁的逻辑学家证明：在任何足够丰富的数学系统中，总有无法证明的真命题。 逻辑 集合 数学文化">
+    <span class="chip odd">奇闻异事</span>
+    <h2>哥德尔：数学能否证明一切</h2>
+    <p>一位 25 岁的逻辑学家证明：在任何足够丰富的数学系统中，总有无法证明的真命题。</p>
+    <p class="tags">相关知识点：逻辑 · 集合 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/xierbote-wenti.html" data-cat="odd" data-text="希尔伯特的 23 个问题 1900 年，一位数学家向新世纪提出了 23 个问题，引领了之后一百年的研究。 数学文化 科学精神 数论">
+    <span class="chip odd">奇闻异事</span>
+    <h2>希尔伯特的 23 个问题</h2>
+    <p>1900 年，一位数学家向新世纪提出了 23 个问题，引领了之后一百年的研究。</p>
+    <p class="tags">相关知识点：数学文化 · 科学精神 · 数论</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/baseer-wenti.html" data-cat="odd" data-text="巴塞尔问题：为什么出现了 π 把所有正整数的平方的倒数加起来，结果竟然和圆周率有关。 数列极限 无穷级数 数学文化">
+    <span class="chip odd">奇闻异事</span>
+    <h2>巴塞尔问题：为什么出现了 π</h2>
+    <p>把所有正整数的平方的倒数加起来，结果竟然和圆周率有关。</p>
+    <p class="tags">相关知识点：数列极限 · 无穷级数 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/wuqiong-daxiao.html" data-cat="odd" data-text="无穷也有大小之分 “我看到了，但我不相信。”这是康托尔发现自己的一个结论时说的话。 集合 对应关系 数学文化">
+    <span class="chip odd">奇闻异事</span>
+    <h2>无穷也有大小之分</h2>
+    <p>“我看到了，但我不相信。”这是康托尔发现自己的一个结论时说的话。</p>
+    <p class="tags">相关知识点：集合 · 对应关系 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/wuqiong-lvguan.html" data-cat="odd" data-text="无穷旅馆 一家客满的旅馆，永远还能再腾出一间客房。 集合 对应关系 数学文化">
+    <span class="chip odd">奇闻异事</span>
+    <h2>无穷旅馆</h2>
+    <p>一家客满的旅馆，永远还能再腾出一间客房。</p>
+    <p class="tags">相关知识点：集合 · 对应关系 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/zuisu-jiangxian.html" data-cat="odd" data-text="最速降线：最快的不是直线 小球从一个点滚到另一个点，哪条路径用时最短？答案不是直线。 导数 数学建模 数学文化">
+    <span class="chip odd">奇闻异事</span>
+    <h2>最速降线：最快的不是直线</h2>
+    <p>小球从一个点滚到另一个点，哪条路径用时最短？答案不是直线。</p>
+    <p class="tags">相关知识点：导数 · 数学建模 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/bufeng-touzhen.html" data-cat="odd" data-text="布丰投针：用扔针的办法求圆周率 把针随机扔在画着平行线的地面上，相交的次数竟然与圆周率有关。 几何概型 圆周率 概率">
+    <span class="chip odd">奇闻异事</span>
+    <h2>布丰投针：用扔针的办法求圆周率</h2>
+    <p>把针随机扔在画着平行线的地面上，相交的次数竟然与圆周率有关。</p>
+    <p class="tags">相关知识点：几何概型 · 圆周率 · 概率</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/milu-weishenme-zhun.html" data-cat="odd" data-text="密率 355/113 为什么这么准 分母不到 1000 的分数里，没有比它更接近圆周率的了。 圆周率 实数 数学文化">
+    <span class="chip odd">奇闻异事</span>
+    <h2>密率 355/113 为什么这么准</h2>
+    <p>分母不到 1000 的分数里，没有比它更接近圆周率的了。</p>
+    <p class="tags">相关知识点：圆周率 · 实数 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/zhengtai-fenbu.html" data-cat="odd" data-text="钟形曲线是怎样出现的 两个骰子的点数之和，已经能画出一条中间高、两边低的曲线。 统计 概率 正态分布">
+    <span class="chip odd">奇闻异事</span>
+    <h2>钟形曲线是怎样出现的</h2>
+    <p>两个骰子的点数之和，已经能画出一条中间高、两边低的曲线。</p>
+    <p class="tags">相关知识点：统计 · 概率 · 正态分布</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/gailv-gonglihua.html" data-cat="odd" data-text="概率论是怎样变得严格的 这门起源于赌桌的学问，在诞生近三百年后才有了严格的基础。 概率 集合 统计">
+    <span class="chip odd">奇闻异事</span>
+    <h2>概率论是怎样变得严格的</h2>
+    <p>这门起源于赌桌的学问，在诞生近三百年后才有了严格的基础。</p>
+    <p class="tags">相关知识点：概率 · 集合 · 统计</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/hamilton-youxi.html" data-cat="odd" data-text="哈密顿的环游游戏 沿着十二面体的棱走遍每一个顶点，并且每个顶点只经过一次，能做到吗？ 图论 立体几何 数学文化">
+    <span class="chip odd">奇闻异事</span>
+    <h2>哈密顿的环游游戏</h2>
+    <p>沿着十二面体的棱走遍每一个顶点，并且每个顶点只经过一次，能做到吗？</p>
+    <p class="tags">相关知识点：图论 · 立体几何 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/zuida-sushu.html" data-cat="odd" data-text="目前已知最大的素数 它有 4100 多万位，写下来需要上万张纸。 素数 整数 数学文化">
+    <span class="chip odd">奇闻异事</span>
+    <h2>目前已知最大的素数</h2>
+    <p>它有 4100 多万位，写下来需要上万张纸。</p>
+    <p class="tags">相关知识点：素数 · 整数 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/zhouqi-chan.html" data-cat="odd" data-text="以素数为周期的蝉 北美的周期蝉每 13 年或 17 年才出现一次，这两个周期都是素数。 素数 最小公倍数 数学建模">
+    <span class="chip odd">奇闻异事</span>
+    <h2>以素数为周期的蝉</h2>
+    <p>北美的周期蝉每 13 年或 17 年才出现一次，这两个周期都是素数。</p>
+    <p class="tags">相关知识点：素数 · 最小公倍数 · 数学建模</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/wanquan-shu.html" data-cat="odd" data-text="完全数：等于自身各因数之和的数 6 = 1 + 2 + 3，28 = 1 + 2 + 4 + 7 + 14，这样的数叫作完全数。 整数 等比数列 数学文化">
+    <span class="chip odd">奇闻异事</span>
+    <h2>完全数：等于自身各因数之和的数</h2>
+    <p>6 = 1 + 2 + 3，28 = 1 + 2 + 4 + 7 + 14，这样的数叫作完全数。</p>
+    <p class="tags">相关知识点：整数 · 等比数列 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/rsa-mima.html" data-cat="odd" data-text="RSA：把秘密锁进两个大素数的乘积里 乘起来很容易，分解回去却很难，这个不对称性保护着网络上的信息。 素数 算法 数学建模">
+    <span class="chip odd">奇闻异事</span>
+    <h2>RSA：把秘密锁进两个大素数的乘积里</h2>
+    <p>乘起来很容易，分解回去却很难，这个不对称性保护着网络上的信息。</p>
+    <p class="tags">相关知识点：素数 · 算法 · 数学建模</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/chouti-yuanli.html" data-cat="odd" data-text="抽屉原理：鸽子比鸽笼多 13 个人中一定有两个人属相相同，这个结论为什么不需要知道任何人的属相？ 计数原理 逻辑推理 推理与证明">
+    <span class="chip odd">奇闻异事</span>
+    <h2>抽屉原理：鸽子比鸽笼多</h2>
+    <p>13 个人中一定有两个人属相相同，这个结论为什么不需要知道任何人的属相？</p>
+    <p class="tags">相关知识点：计数原理 · 逻辑推理 · 推理与证明</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/ajimide-yangpishu.html" data-cat="odd" data-text="阿基米德的重写本 一本中世纪的祈祷书下面，藏着已经失传的阿基米德手稿。 数学文化 极限思想 科学精神">
+    <span class="chip odd">奇闻异事</span>
+    <h2>阿基米德的重写本</h2>
+    <p>一本中世纪的祈祷书下面，藏着已经失传的阿基米德手稿。</p>
+    <p class="tags">相关知识点：数学文化 · 极限思想 · 科学精神</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/ling-dian-jiu.html" data-cat="odd" data-text="0.999… 等于 1 吗 很多人觉得它比 1 小一点点，但在实数里，两者就是同一个数。 实数 数列极限 无穷等比数列">
+    <span class="chip odd">奇闻异事</span>
+    <h2>0.999… 等于 1 吗</h2>
+    <p>很多人觉得它比 1 小一点点，但在实数里，两者就是同一个数。</p>
+    <p class="tags">相关知识点：实数 · 数列极限 · 无穷等比数列</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/napolun-dingli.html" data-cat="odd" data-text="拿破仑定理 以任意三角形的三边向外作等边三角形，它们的中心也构成等边三角形。 平面几何 向量 数学文化">
+    <span class="chip odd">奇闻异事</span>
+    <h2>拿破仑定理</h2>
+    <p>以任意三角形的三边向外作等边三角形，它们的中心也构成等边三角形。</p>
+    <p class="tags">相关知识点：平面几何 · 向量 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
+  <a class="card" href="stories/fu-shier-fenzhiyi.html" data-cat="odd" data-text="1 + 2 + 3 + … 等于 −1/12 吗 这个在网上流传很广的等式，并不是说这串数相加的结果是负数。 数列极限 等比数列 数学文化">
+    <span class="chip odd">奇闻异事</span>
+    <h2>1 + 2 + 3 + … 等于 −1/12 吗</h2>
+    <p>这个在网上流传很广的等式，并不是说这串数相加的结果是负数。</p>
+    <p class="tags">相关知识点：数列极限 · 等比数列 · 数学文化</p>
+    <span class="go">阅读故事</span>
+  </a>
   </div>
-  <p class="empty" id="empty">这个分类下暂时没有故事。</p>
+  <p class="empty" id="empty">没有找到符合条件的故事。</p>
 </main>
 
 <footer>故事中的人物、年代与出处尽量依据可查的史料，属于传说的地方文中已注明。<br>仅供教学使用。</footer>
 
 <script>
-document.getElementById('filters').addEventListener('click', function (e) {
-  var btn = e.target.closest('button');
-  if (!btn) return;
-  this.querySelectorAll('button').forEach(function (b) { b.classList.toggle('on', b === btn); });
-  var cat = btn.dataset.cat, shown = 0;
-  document.querySelectorAll('.card').forEach(function (c) {
-    var show = cat === 'all' || c.dataset.cat === cat;
-    c.classList.toggle('hide', !show);
-    if (show) shown++;
+(function () {
+  var cat = 'all', query = '';
+  function apply() {
+    var shown = 0;
+    document.querySelectorAll('.card').forEach(function (c) {
+      var show = (cat === 'all' || c.dataset.cat === cat) && c.dataset.text.indexOf(query) !== -1;
+      c.classList.toggle('hide', !show);
+      if (show) shown++;
+    });
+    document.getElementById('empty').style.display = shown ? 'none' : 'block';
+    document.getElementById('count').textContent = shown + ' 篇';
+  }
+  document.getElementById('filters').addEventListener('click', function (e) {
+    var btn = e.target.closest('button');
+    if (!btn) return;
+    this.querySelectorAll('button').forEach(function (b) { b.classList.toggle('on', b === btn); });
+    cat = btn.dataset.cat;
+    apply();
   });
-  document.getElementById('empty').style.display = shown ? 'none' : 'block';
-});
+  document.getElementById('search').addEventListener('input', function () {
+    query = this.value.trim();
+    apply();
+  });
+  apply();
+})();
 </script>
 
 </body>

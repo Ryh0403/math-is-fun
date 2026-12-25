@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Math is Fun · 故事汇 · RSA：把秘密锁进两个大素数的乘积里</title>
+<link rel="stylesheet" href="../style.css">
+<style>.back-home { position:fixed; left:14px; top:14px; z-index:20; background:#9C6634; color:#fff; text-decoration:none; padding:7px 14px; border-radius:20px; font-size:14px; box-shadow:0 2px 8px rgba(0,0,0,.18); } .back-home:hover { background:#7a4f27; }</style></head>
+<body><a class="back-home" href="../index.html">← 返回故事汇首页</a>
+
+<header class="site">
+  <h1><a href="../index.html">高中数学故事汇</a></h1>
+  <p class="sub">知识点的由来、数学家的逸事、与数学有关的奇闻异事，每篇几分钟，读完顺便理解课本。</p>
+</header>
+
+<main class="story">
+  <nav class="back"><a href="../index.html">← 全部故事</a></nav>
+  <article>
+    <span class="chip odd">奇闻异事</span>
+    <h1>RSA：把秘密锁进两个大素数的乘积里</h1>
+    <p class="meta">相关知识点：素数 · 算法 · 数学建模 ｜ 阅读约 1 分钟</p>
+<p>1977 年，三位年轻的美国研究者李维斯特（Rivest）、萨莫尔（Shamir）和阿德莱曼（Adleman）发明了一种加密方法，后来用三人姓氏的首字母命名为 RSA。同年 8 月，科普作家马丁·加德纳在《科学美国人》的专栏上介绍了它，并公开了一个 129 位的挑战数字，请读者把它分解成两个素数的乘积。</p>
+<p>它的基本想法是：把两个很大的素数相乘很容易，但要把得到的乘积分解回原来的两个素数，却极其困难。公开的“公钥”包含这个乘积，保密的“私钥”则必须用到原来的两个素数。这样，任何人都可以用公钥加密，只有掌握私钥的人才能解开。</p>
+<p>这个数字用当时的计算机来分解，预计需要极长的时间。但 1994 年，大约 600 名志愿者通过互联网分头计算，只用了 8 个月就把它分解了出来。其中一个因数是 64 位，另一个是 65 位。</p>
+<p>此后，实际使用的 RSA 密钥长度不断增加，目前常用的是上千位的数字。</p>
+<aside class="box">
+<b>接上课本</b>
+<p>用计算器算一算：两个 20 位的数相乘很快，但要判断一个 40 位的数是不是素数，需要尝试多少个可能的因数？</p>
+</aside>
+  </article>
+  <nav class="pager">
+    <a class="prev" href="wanquan-shu.html"><small>上一篇</small><span class="t">完全数：等于自身各因数之和的数</span></a>
+    <a class="next" href="chouti-yuanli.html"><small>下一篇</small><span class="t">抽屉原理：鸽子比鸽笼多</span></a>
+  </nav>
+</main>
+
+<footer>故事中的人物、年代与出处尽量依据可查的史料，属于传说的地方文中已注明。<br>仅供教学使用。</footer>
+
+
+</body>
+</html>

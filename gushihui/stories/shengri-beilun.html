@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Math is Fun · 故事汇 · 生日悖论：一个班里有两人同一天过生日</title>
+<link rel="stylesheet" href="../style.css">
+<style>.back-home { position:fixed; left:14px; top:14px; z-index:20; background:#9C6634; color:#fff; text-decoration:none; padding:7px 14px; border-radius:20px; font-size:14px; box-shadow:0 2px 8px rgba(0,0,0,.18); } .back-home:hover { background:#7a4f27; }</style></head>
+<body><a class="back-home" href="../index.html">← 返回故事汇首页</a>
+
+<header class="site">
+  <h1><a href="../index.html">高中数学故事汇</a></h1>
+  <p class="sub">知识点的由来、数学家的逸事、与数学有关的奇闻异事，每篇几分钟，读完顺便理解课本。</p>
+</header>
+
+<main class="story">
+  <nav class="back"><a href="../index.html">← 全部故事</a></nav>
+  <article>
+    <span class="chip odd">奇闻异事</span>
+    <h1>生日悖论：一个班里有两人同一天过生日</h1>
+    <p class="meta">相关知识点：概率 · 对立事件 · 计数原理 ｜ 阅读约 1 分钟</p>
+<p>一个班有 50 名同学，其中有两人生日相同的可能性有多大？很多人的直觉是：一年有 365 天，50 个人只占其中很小一部分，可能性应该不大。</p>
+<p>但实际上，这个可能性高达 97%。而且只要 23 个人，其中两人同一天过生日的可能性就超过了 50%。</p>
+<p>这并不矛盾。直接计算“有人生日相同”比较麻烦，可以转而计算它的对立事件：所有人的生日都不相同。</p>
+<p>第一个人的生日可以是 365 天中的任何一天；第二个人要与第一个人不同，有 364 种可能；第三个人有 363 种……当人数为 n 时，所有人生日都不相同的概率是 365 × 364 × … × (365 − n + 1) ÷ 365<sup>n</sup>。再用 1 减去它，就是所求的概率。</p>
+<p>当 n = 23 时，所求的概率约为 50.7%；当 n = 50 时，约为 97%。</p>
+<aside class="think">
+<b>想一想</b>
+<p>23 个人两两配对，一共有多少对？答案是 253 对。每一对同一天过生日的可能性虽然很小，但这么多的对数累积起来，可能性就大了。</p>
+</aside>
+  </article>
+  <nav class="pager">
+    <a class="prev" href="sanmen-wenti.html"><small>上一篇</small><span class="t">三门问题：换还是不换</span></a>
+    <a class="next" href="dutude-miuwu.html"><small>下一篇</small><span class="t">赌徒的谬误：连出 26 次黑色之后</span></a>
+  </nav>
+</main>
+
+<footer>故事中的人物、年代与出处尽量依据可查的史料，属于传说的地方文中已注明。<br>仅供教学使用。</footer>
+
+
+</body>
+</html>

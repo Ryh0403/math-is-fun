@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Math is Fun · 故事汇 · 汉诺塔：世界末日的传说</title>
+<link rel="stylesheet" href="../style.css">
+<style>.back-home { position:fixed; left:14px; top:14px; z-index:20; background:#9C6634; color:#fff; text-decoration:none; padding:7px 14px; border-radius:20px; font-size:14px; box-shadow:0 2px 8px rgba(0,0,0,.18); } .back-home:hover { background:#7a4f27; }</style></head>
+<body><a class="back-home" href="../index.html">← 返回故事汇首页</a>
+
+<header class="site">
+  <h1><a href="../index.html">高中数学故事汇</a></h1>
+  <p class="sub">知识点的由来、数学家的逸事、与数学有关的奇闻异事，每篇几分钟，读完顺便理解课本。</p>
+</header>
+
+<main class="story">
+  <nav class="back"><a href="../index.html">← 全部故事</a></nav>
+  <article>
+    <span class="chip odd">奇闻异事</span>
+    <h1>汉诺塔：世界末日的传说</h1>
+    <p class="meta">相关知识点：递推数列 · 等比数列 · 算法 ｜ 阅读约 1 分钟</p>
+<p>汉诺塔是一个著名的益智玩具：有三根柱子，其中一根上套着若干个大小不同的圆盘，大的在下，小的在上。要求把所有的圆盘移到另一根柱子上，每次只能移动一个圆盘，并且在移动的任何时候，都不能把大圆盘放在小圆盘上面。</p>
+<p>1883 年，法国数学家卢卡斯（Édouard Lucas）把这个游戏推向了市场，并为它编了一个传说：在印度的一座神庙里，僧侣们日夜不停地移动着 64 个圆盘，一旦移动完成，世界就会终结。</p>
+<p>设移动 n 个圆盘最少需要 a<sub>n</sub> 次。要把最大的圆盘移过去，必须先把上面 n − 1 个圆盘移到另一根柱子上，再把最大的移过去，最后把 n − 1 个圆盘移回来。所以 a<sub>n</sub> = 2a<sub>n−1</sub> + 1，并且 a<sub>1</sub> = 1。由此得到 a<sub>n</sub> = 2<sup>n</sup> − 1。</p>
+<p>当 n = 64 时，需要移动 2<sup>64</sup> − 1 次。即使每秒移动一次，也需要约 5800 亿年。</p>
+<aside class="think">
+<b>想一想</b>
+<p>把 a<sub>n</sub> = 2a<sub>n−1</sub> + 1 的两边同时加上 1，你能得到什么？这个式子对求通项公式有什么帮助？</p>
+</aside>
+  </article>
+  <nav class="pager">
+    <a class="prev" href="qipan-maili.html"><small>上一篇</small><span class="t">棋盘上的麦粒</span></a>
+    <a class="next" href="duizhe-yueqiu.html"><small>下一篇</small><span class="t">把一张纸对折多少次能到月球</span></a>
+  </nav>
+</main>
+
+<footer>故事中的人物、年代与出处尽量依据可查的史料，属于传说的地方文中已注明。<br>仅供教学使用。</footer>
+
+
+</body>
+</html>
