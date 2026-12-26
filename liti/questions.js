@@ -361,4 +361,76 @@ window.SITE_DATA.questions = [
     answer: '（1）见证明；（2）\\(AD=\\sqrt3\\)。',
     source: { title: '中国教育在线 · 2024年新课标Ⅰ卷原卷第4页', url: 'https://gaokao.eol.cn/shiti/sx/202406/t20240612_2616028_3.shtml' }
   }
-];
+
+  ,{
+    id: '2023-new1-14', year: 2023, paper: '新课标Ⅰ卷', number: '14', chapter: 'area', subtype: '正四棱台的体积',
+    statement: ['在正四棱台 \\(ABCD-A_1B_1C_1D_1\\) 中，\\(AB=2\\)，\\(A_1B_1=1\\)，\\(AA_1=\\sqrt{2}\\)，则该棱台的体积为________。'],
+    solution: [
+      '下底面是边长为 \\(2\\) 的正方形、上底面是边长为 \\(1\\) 的正方形。上、下底面中心的水平偏移等于侧棱在底面上的投影长度 \\(\\frac{\\sqrt{2}}{2}\\)，',
+      '所以棱台的高 \\(h=\\sqrt{AA_1^2-\\left(\\frac{\\sqrt{2}}{2}\\right)^2}=\\sqrt{2-\\frac{1}{2}}=\\frac{\\sqrt{6}}{2}\\)。',
+      '由棱台体积公式 \\(V=\\frac{h}{3}\\left(S_1+S_2+\\sqrt{S_1S_2}\\right)=\\frac{1}{3}\\cdot\\frac{\\sqrt{6}}{2}\\times(4+1+2)=\\frac{7\\sqrt{6}}{6}\\)。'
+    ],
+    answer: '\\(\\dfrac{7\\sqrt{6}}{6}\\)。',
+    source: { title: '学科网 · 2023年新课标Ⅰ卷第14题', url: 'https://m.renrendoc.com/paper/323153274.html' }
+  },
+  {
+    id: '2023-new2-14', year: 2023, paper: '新课标Ⅱ卷', number: '14', chapter: 'area', subtype: '四棱锥截成棱台的体积',
+    statement: ['底面边长为 \\(4\\) 的正四棱锥被平行于其底面的平面所截，截去一个底面边长为 \\(2\\)、高为 \\(3\\) 的正四棱锥，所得棱台的体积为________。'],
+    solution: [
+      '截去的小棱锥底面边长为 \\(2\\)，是原棱锥底面边长的一半，所以原棱锥的高为 \\(2\\times 3=6\\)，棱台的高为 \\(6-3=3\\)。',
+      '由棱台体积公式，\\(V=\\frac{h}{3}\\left(S_1+S_2+\\sqrt{S_1S_2}\\right)=\\frac{3}{3}\\times(16+4+\\sqrt{16\\times 4})=16+4+8=28\\)。'
+    ],
+    answer: '\\(28\\)。',
+    source: { title: '学科网 · 2023年新课标Ⅱ卷第14题', url: 'https://m.renrendoc.com/paper/330307658.html' }
+  },
+  {
+    id: '2022-new2-11', year: 2022, paper: '新高考Ⅱ卷', number: '11（多选）', chapter: 'area', subtype: '三棱锥的体积关系',
+    statement: [
+      '如图，四边形 \\(ABCD\\) 为正方形，\\(ED\\perp\\) 平面 \\(ABCD\\)，\\(FB\\parallel ED\\)，\\(AB=ED=2FB\\)，记三棱锥 \\(E-ACD\\)，\\(F-ABC\\)，\\(F-ABD\\) 的体积分别为 \\(V_1\\)，\\(V_2\\)，\\(V_3\\)，则（　　）',
+      'A．\\(V_3=2V_2\\)　　B．\\(V_3=V_1\\)　　C．\\(V_1=V_2+V_3\\)　　D．\\(2V_1=3V_2\\)'
+    ],
+    solution: [
+      '设正方形边长为 \\(a\\)，则 \\(ED=a\\)，\\(FB=\\dfrac{a}{2}\\)。\\(\\triangle ACD\\)，\\(\\triangle ABC\\)，\\(\\triangle ABD\\) 的面积均为 \\(\\dfrac{a^2}{2}\\)。',
+      '\\(V_1=\\dfrac{1}{3}\\cdot\\dfrac{a^2}{2}\\cdot ED=\\dfrac{a^3}{6}\\)，\\(V_2=V_3=\\dfrac{1}{3}\\cdot\\dfrac{a^2}{2}\\cdot FB=\\dfrac{a^3}{12}\\)。',
+      '所以 \\(V_1=V_2+V_3\\)，选 C。'
+    ],
+    answer: 'C',
+    source: { title: '人人文库 · 2022年新高考Ⅱ卷第11题', url: 'https://m.renrendoc.com/paper/317266808.html' }
+  },
+  {
+    id: '2019-national2-li-17', year: 2019, paper: '全国Ⅱ卷 · 理科', number: '17', chapter: 'perpendicular', subtype: '线面垂直与二面角',
+    statement: [
+      '如图，长方体 \\(ABCD-A_1B_1C_1D_1\\) 的底面 \\(ABCD\\) 是正方形，点 \\(E\\) 在棱 \\(AA_1\\) 上，\\(BE\\perp EC_1\\)。',
+      '（1）证明：\\(BE\\perp\\) 平面 \\(EB_1C_1\\)；',
+      '（2）若 \\(AE=A_1E\\)，求二面角 \\(B-EC-C_1\\) 的正弦值。'
+    ],
+    solution: [
+      '（1）在长方体中，\\(B_1C_1\\perp\\) 平面 \\(ABB_1A_1\\)，而 \\(BE\\subset\\) 平面 \\(ABB_1A_1\\)，所以 \\(BE\\perp B_1C_1\\)。又已知 \\(BE\\perp EC_1\\)，且 \\(EC_1\\) 与 \\(B_1C_1\\) 是平面 \\(EB_1C_1\\) 内两条相交直线，所以 \\(BE\\perp\\) 平面 \\(EB_1C_1\\)。',
+      '（2）设底面边长为 \\(a\\)，棱柱高为 \\(h\\)，\\(E(0,0,t)\\)。由 \\(BE\\perp EC_1\\) 得 \\(-a^2+t(h-t)=0\\)。由 \\(AE=A_1E\\) 得 \\(t=\\dfrac{h}{2}\\)，代入得 \\(h=2a\\)。',
+      '取 \\(a=1\\)，则 \\(B(1,0,0)\\)，\\(C(1,1,0)\\)，\\(C_1(1,1,2)\\)，\\(E(0,0,1)\\)，\\(\\overrightarrow{EB}=(1,0,-1)\\)，\\(\\overrightarrow{EC}=(1,1,-1)\\)，\\(\\overrightarrow{EC_1}=(1,1,1)\\)。',
+      '平面 \\(BEC\\) 的法向量 \\(\\boldsymbol n_1=\\overrightarrow{EB}\\times\\overrightarrow{EC}=(1,0,1)\\)，平面 \\(C_1EC\\) 的法向量 \\(\\boldsymbol n_2=\\overrightarrow{EC}\\times\\overrightarrow{EC_1}=(2,-2,0)\\)。',
+      '所以 \\(\\cos\\theta=\\dfrac{|\\boldsymbol n_1\\cdot\\boldsymbol n_2|}{|\\boldsymbol n_1||\\boldsymbol n_2|}=\\dfrac{2}{\\sqrt{2}\\times 2\\sqrt{2}}=\\dfrac{1}{2}\\)，二面角为 \\(60^\\circ\\)，正弦值为 \\(\\dfrac{\\sqrt{3}}{2}\\)。'
+    ],
+    answer: '（2）\\(\\dfrac{\\sqrt{3}}{2}\\)。',
+    source: { title: 'CSDN · 2019年全国Ⅱ卷理科第17题建系', url: 'https://blog.csdn.net/wanghai2018/article/details/140928231' }
+  },
+  {
+    id: '2021-new1-12', year: 2021, paper: '新高考Ⅰ卷', number: '12（多选）', chapter: 'perpendicular', subtype: '正三棱柱中的动点',
+    statement: [
+      '在正三棱柱 \\(ABC-A_1B_1C_1\\) 中，\\(AB=AA_1=1\\)，点 \\(P\\) 满足 \\(\\overrightarrow{BP}=\\lambda\\overrightarrow{BC}+\\mu\\overrightarrow{BB_1}\\)，其中 \\(\\lambda\\in[0,1]\\)，\\(\\mu\\in[0,1]\\)，则（　　）',
+      'A．当 \\(\\lambda=1\\) 时，\\(\\triangle AB_1P\\) 的周长为定值',
+      'B．当 \\(\\mu=1\\) 时，三棱锥 \\(P-A_1BC\\) 的体积为定值',
+      'C．当 \\(\\lambda=\\dfrac{1}{2}\\) 时，有且仅有一个点 \\(P\\)，使得 \\(AP\\perp BP\\)',
+      'D．当 \\(\\mu=\\dfrac{1}{2}\\) 时，有且仅有一个点 \\(P\\)，使得 \\(A_1P\\perp BP\\)'
+    ],
+    solution: [
+      '设 \\(B(0,0,0)\\)，\\(C(1,0,0)\\)，\\(A\\left(\\dfrac{1}{2},\\dfrac{\\sqrt{3}}{2},0\\right)\\)，\\(B_1(0,0,1)\\)，\\(A_1\\left(\\dfrac{1}{2},\\dfrac{\\sqrt{3}}{2},1\\right)\\)，则 \\(P=(\\lambda,0,\\mu)\\)。',
+      'A 错误：\\(\\lambda=1\\) 时，\\(AP+PB_1=\\sqrt{1+\\mu^2}+\\sqrt{1+(1-\\mu)^2}\\)，随 \\(\\mu\\) 变化，周长不为定值。',
+      'B 正确：\\(\\mu=1\\) 时 \\(P\\) 在线段 \\(B_1C_1\\) 上，\\(B_1C_1\\parallel BC\\)，所以 \\(P\\) 到平面 \\(A_1BC\\) 的距离为定值，体积为定值。',
+      'C 正确：\\(\\lambda=\\dfrac{1}{2}\\) 时，\\(\\overrightarrow{AP}=\\left(0,-\\dfrac{\\sqrt{3}}{2},\\mu\\right)\\)，\\(\\overrightarrow{BP}=\\left(\\dfrac{1}{2},0,\\mu\\right)\\)，数量积为 \\(\\mu^2\\)，仅当 \\(\\mu=0\\) 时垂直，恰有一个点。',
+      'D 正确：\\(\\mu=\\dfrac{1}{2}\\) 时，\\(\\overrightarrow{A_1P}=\\left(\\lambda-\\dfrac{1}{2},-\\dfrac{\\sqrt{3}}{2},-\\dfrac{1}{2}\\right)\\)，\\(\\overrightarrow{BP}=\\left(\\lambda,0,\\dfrac{1}{2}\\right)\\)，数量积为 \\(\\lambda^2-\\dfrac{\\lambda}{2}-\\dfrac{1}{4}=0\\)，解得 \\(\\lambda=\\dfrac{1+\\sqrt{5}}{4}\\in[0,1]\\)，恰有一个点。'
+    ],
+    answer: 'BCD',
+    source: { title: '人人文库 · 2021年新高考Ⅰ卷第12题', url: 'https://m.renrendoc.com/paper/317266808.html' }
+  }
+]
