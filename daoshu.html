@@ -75,13 +75,56 @@ section h3 .num { font-family: Georgia, serif; color: #9C6634; font-weight: bold
 .ans { background: #F7F0E6; border-radius: 6px; padding: 8px 12px; margin: 8px 0; }
 .global-toggle { position: fixed; right: 14px; top: 14px; z-index: 20; }
 .global-toggle button { margin-left: 6px; }
+</style><style>
+/* ===== Math is Fun · 统一视觉（纸面风格） ===== */
+:root { --paper:#f7f3eb; --card:#fffdf9; --ink:#292b28; --muted:#74746d; --line:#ded7ca; --accent:#966038; --accent-dark:#704325; --accent-soft:#f1e5d6; --sage:#526e63; }
+body { background: var(--paper); color: var(--ink); font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 15px; line-height: 1.85; -webkit-font-smoothing: antialiased; padding-top: 76px; }
+header, header.site { background: rgba(255,253,249,.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(12px); padding: 0; position: fixed; inset: 0 0 auto; height: 64px; z-index: 100; display: flex; align-items: center; }
+header .mf-inner { width: 100%; display: flex; align-items: center; gap: 16px; padding: 0 26px; }
+header .mf-mark { font-family: Georgia,"Times New Roman",serif; font-style: italic; font-weight: bold; font-size: 30px; color: #966038; }
+header .mf-brand { display: flex; flex-direction: column; }
+header .mf-brand strong { font-size: 18px; letter-spacing: .06em; color: var(--ink); }
+header .mf-brand small { color: var(--muted); font-size: 11px; letter-spacing: .06em; margin-top: 3px; }
+header .mf-home { margin-left: auto; background: var(--accent); color: #fff; text-decoration: none; padding: 6px 16px; border-radius: 18px; font-size: 14px; white-space: nowrap; }
+header .mf-home:hover { background: var(--accent-dark); }
+header h1, header p { display: none; }
+nav { top: 64px; background: #292b28; box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+nav a { color: #ded7ca; }
+nav a:hover { background: #966038; }
+main { max-width: 1040px; }
+section { background: var(--card); border: 1px solid var(--line); box-shadow: 0 12px 34px rgba(76,59,39,.06); border-radius: 12px; }
+section h1 { font-family: "Noto Serif SC", Georgia, "SimSun", "Songti SC", serif; color: var(--ink); border-bottom-color: var(--accent); }
+section h1 .num { color: #966038; }
+section h2 { color: #966038; font-family: "Noto Serif SC", Georgia, "SimSun", serif; }
+section h3, .qhead { font-family: "Noto Serif SC", Georgia, "SimSun", serif; background: #f1e5d6; border-left-color: #966038; }
+.panel.method { background: #f1e5d6; border-left-color: #966038; }
+.flow { background: #e7dccb; }
+.panel.problem { background: #fff8ec; border-color: #e3cba8; border-left-color: #966038; }
+.tag { background: #966038; }
+.tag.m { background: #b0834f; }
+.tag.f { background: #292b28; }
+.tag.c { background: #a88b6c; }
+.tag.s { background: #595959; }
+.tag.q { background: #966038; }
+.tag.a { background: #966038; }
+.card { border-bottom-color: #ded7ca; }
+.card p.first { border-left-color: #966038; }
+.sim { background: #f1e5d6; border-color: #e0d4c2; }
+.sim h4 { font-family: "Noto Serif SC", Georgia, "SimSun", serif; color: #704325; }
+button { background: #966038; }
+button:hover { background: #704325; }
+input[type=range] { accent-color: #966038; }
+.toggle { color: #966038; border-color: #966038; background: #fffdf9; }
+.toggle:hover { background: #966038; color: #fff; }
+.ans { background: #f1e5d6; color: #966038; }
+.sol strong { color: #966038; }
+.reveal { border-left-color: #ded7ca; }
+.global-toggle button { background: #966038; }
+.back-home { display: none; }
 </style></head>
 <body>
-<header>
-  <h1>高中导数题型方法归纳</h1>
-  <p>十二类核心题型 · 方法归纳 · 解题流程 · 同类对比 · 真题精讲（56 道真题完整解析） · 9 个交互动画</p>
-</header>
-<a class="back-home" href="jiangyi.html" title="返回讲义选择">← 返回讲义选择</a><div class="global-toggle"><button id="expand-all">全部展开</button><button id="collapse-all">全部收起</button></div><nav><a href="#s0">使用说明</a><a href="#ch0">切线问题</a><a href="#ch1">含参单调性讨论</a><a href="#ch2">极值与最值问题</a><a href="#ch3">零点问题</a><a href="#ch4">隐零点问题</a><a href="#ch5">恒成立与端点效应</a><a href="#ch6">不等式证明与放缩</a><a href="#ch7">极值点偏移与双变量问题</a><a href="#ch8">导数与比大小</a><a href="#ch9">同构（指对同构）</a><a href="#ch10">任意与存在（能成立）问题</a><a href="#ch11">总览</a></nav>
+<header class="site"><div class="mf-inner"><span class="mf-mark">π</span><span class="mf-brand"><strong>Math is Fun</strong><small>高考导数题型方法归纳</small></span><a class="mf-home" href="jiangyi.html">← 讲义选择</a></div></header>
+<div class="global-toggle"><button id="expand-all">全部展开</button><button id="collapse-all">全部收起</button></div><nav><a href="#s0">使用说明</a><a href="#ch0">切线问题</a><a href="#ch1">含参单调性讨论</a><a href="#ch2">极值与最值问题</a><a href="#ch3">零点问题</a><a href="#ch4">隐零点问题</a><a href="#ch5">恒成立与端点效应</a><a href="#ch6">不等式证明与放缩</a><a href="#ch7">极值点偏移与双变量问题</a><a href="#ch8">导数与比大小</a><a href="#ch9">同构（指对同构）</a><a href="#ch10">任意与存在（能成立）问题</a><a href="#ch11">总览</a></nav>
 <main>
 <section id="s0">
 
